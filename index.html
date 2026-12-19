@@ -1,0 +1,778 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>South West Goulburn Landcare Newsletter, December 2026 (review copy)</title>
+<meta name="description" content="Photo points at Lyndale Park, the department's new name, a 15 gram hunter, song birds, summer weeds and a Christmas thank you.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#3f6b1f">
+<style>
+/* ==========================================================================
+   SWGLN newsletter, October 2026. Web stylesheet.
+   Rebuilt 19 October 2026. build.js inlines this file into web/index.html.
+   Sections: 1 tokens, 2 base, 3 links and buttons, 4 layout and contents,
+   5 masthead and intro, 6 article furniture, 7 figures, 8 display numerals,
+   9 article treatments, 10 groups spread, 11 what's on, 12 ads, 13 footer,
+   14 responsive, 15 motion.
+   ========================================================================== */
+@import url('https://fonts.googleapis.com/css2?family=Libre+Bodoni:ital,wght@0,400;0,600;0,700;1,400&family=Public+Sans:wght@400;500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400&display=swap');
+
+/* 1 tokens ---------------------------------------------------------------- */
+:root{
+ --g:#75a538;          /* brand green */
+ --gd:#3f6b1f;         /* text green on light grounds */
+ --gdd:#24401a;        /* deep green panels */
+ --gh:#2f5316;         /* button hover */
+ --cream:#f6f3ea;      /* alternate section ground */
+ --pap:#fff;
+ --ink:#14180f;--body:#2c3123;--mut:#5d6454;--rule:#dcd7c9;
+ --plum:#8a084e;--vs:#1B4424;--vsa:#50844F;
+ --disp:'Libre Bodoni',Georgia,serif;
+ --ui:'Public Sans',-apple-system,'Helvetica Neue',Arial,sans-serif;
+ --txt:'Source Serif 4',Georgia,serif;
+ --s1:24px;--s2:32px;--s3:48px;--s4:64px;--s5:96px;
+ --gut:24px;           /* side gutter */
+ --max:1080px;         /* 12 column grid width */
+ --measure:68ch;
+ --toc:236px;
+ --t:200ms;
+}
+
+/* 2 base ------------------------------------------------------------------ */
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:16px}
+body{margin:0;background:var(--pap);color:var(--body);font:400 17px/1.6 var(--txt);
+ font-optical-sizing:auto;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+h1,h2,h3,h4,p,li,dd,dt,figcaption,blockquote{overflow-wrap:break-word}
+img,svg{max-width:100%;height:auto;display:block}
+.skip{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:12px 18px;z-index:200}
+.skip:focus{left:12px;top:12px}
+#bar{position:fixed;top:0;left:0;height:3px;background:var(--g);width:0;z-index:99}
+mark.pending{background:#fff3a3;color:inherit;padding:0 3px}
+
+/* 3 links and buttons ----------------------------------------------------- */
+a{color:var(--gd);text-decoration-thickness:1px;text-underline-offset:3px;
+ transition:color var(--t),text-decoration-color var(--t),background-color var(--t)}
+a:hover{color:var(--gh);text-decoration-thickness:2px}
+a:focus-visible{outline:3px solid var(--g);outline-offset:3px;border-radius:2px}
+.btn{display:inline-block;background:var(--gd);color:#fff;text-decoration:none;
+ font:600 15.5px/1.2 var(--ui);padding:14px 22px;border:2px solid var(--gd);border-radius:3px;
+ transition:background-color var(--t),border-color var(--t),color var(--t)}
+.btn:hover{background:var(--gh);border-color:var(--gh);color:#fff}
+.btn:focus-visible{outline:3px solid var(--g);outline-offset:3px}
+.btn.ghost{background:transparent;color:var(--gd)}
+.btn.ghost:hover{background:var(--gd);color:#fff}
+.btn.light{background:var(--cream);border-color:var(--cream);color:var(--gdd)}
+.btn.light:hover{background:#fff;border-color:#fff;color:var(--ink)}
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin:var(--s1) 0 0}
+
+/* 4 layout and contents --------------------------------------------------- */
+.in{max-width:var(--max);margin:0 auto;padding:0 var(--gut)}
+.sec{padding:var(--s4) 0}
+.sec.pap{background:var(--pap)}
+.sec.cream{background:var(--cream)}
+.sec + .sec.pap{border-top:1px solid var(--rule)}
+.layout{display:block}
+.toc-side{display:none}
+.toc-m{background:var(--cream);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.toc-m summary{cursor:pointer;list-style:none;padding:16px var(--gut);font:600 13px/1 var(--ui);
+ font-variant:all-small-caps;letter-spacing:.14em;font-size:17px;color:var(--gd);display:flex;justify-content:space-between}
+.toc-m summary::-webkit-details-marker{display:none}
+.toc-m summary::after{content:'+';font:400 22px/0.7 var(--ui)}
+.toc-m details[open] summary::after{content:'\2212'}
+.toc-m ol{list-style:none;margin:0;padding:0 var(--gut) 16px}
+.toc-m li a{display:block;padding:10px 0;border-top:1px solid var(--rule);font:500 16px/1.35 var(--ui);color:var(--ink);text-decoration:none}
+.toc-m li a:hover{color:var(--gd)}
+.sec .totoc{margin:var(--s3) 0 0;font:500 14px/1 var(--ui)}
+.totoc a{color:var(--mut);text-decoration:none}
+.totoc a::before{content:'\2191\00a0'}
+.totoc a:hover{color:var(--gd)}
+
+/* 5 masthead and intro ---------------------------------------------------- */
+.mast{background:var(--pap)}
+.mast-bar{padding:var(--s1) var(--gut) 20px;max-width:1280px;margin:0 auto}
+.banner{width:100%;max-width:440px;margin:0 auto}
+.mast-hero{position:relative;max-width:1280px;margin:0 auto}
+.mast-photo{margin:0}
+.mast-photo img{width:100%;aspect-ratio:1600/699;object-fit:cover}
+.mast-photo figcaption{margin:0;padding:8px var(--gut);background:var(--gdd);color:#cfe3ae;font:400 12.5px/1.4 var(--ui);text-align:right;border-bottom:1px solid #35562a}
+.mast-photo figcaption .cap{color:#e9f1dc}
+.mast-photo .cr{color:#a9c48a}
+.mast-title{background:var(--gdd);color:#fff;padding:var(--s2) var(--gut) var(--s2)}
+.mast-title .kick{color:#cfe3ae;margin-bottom:12px}
+.mast-title h1{font:700 clamp(34px,6.4vw,68px)/1.02 var(--disp);letter-spacing:-.01em;margin:0;max-width:16ch}
+.intro{background:var(--cream);padding:var(--s3) 0}
+.subblock{display:grid;grid-template-columns:168px minmax(0,1fr);gap:var(--s2);align-items:start}
+.subblock img{width:168px;border:1px solid var(--rule);background:#fff}
+.subblock p{margin:0 0 14px;font-size:18px;line-height:1.6;max-width:var(--measure)}
+.subblock p.first::first-letter{float:left;font:700 60px/.8 var(--disp);color:var(--gd);margin:6px 10px 0 0}
+.subblock .acts{margin-top:8px}
+
+/* 6 article furniture ----------------------------------------------------- */
+.ah{margin:0 0 var(--s2);max-width:46rem}
+.kick{font:600 15px/1.2 var(--ui);font-variant:all-small-caps;letter-spacing:.16em;color:var(--gd);margin:0 0 12px}
+h2{font:700 clamp(30px,4.4vw,50px)/1.08 var(--disp);color:var(--ink);margin:0;letter-spacing:-.005em}
+.sec p{margin:0 0 1.1em;max-width:var(--measure)}
+.txt{max-width:var(--measure)}
+p.first::first-letter{float:left;font:700 64px/.8 var(--disp);color:var(--gd);margin:6px 10px 0 0}
+.dek{font:400 20px/1.5 var(--ui);color:var(--mut);max-width:44rem;margin:-12px 0 var(--s3)}
+h3.sub{font:600 21px/1.3 var(--ui);color:var(--ink);margin:var(--s2) 0 12px}
+blockquote.pq{margin:var(--s3) 0;padding:0 0 0 var(--s1);border-left:3px solid var(--g);max-width:40rem}
+blockquote.pq p{font:400 clamp(24px,2.8vw,32px)/1.3 var(--disp);color:var(--ink);margin:0;max-width:none}
+.greybox{background:#efede6;border:1px solid var(--rule);padding:var(--s1) 28px;max-width:var(--measure)}
+.greybox p{margin:0;font:400 17px/1.5 var(--ui);color:var(--mut)}
+
+/* 7 figures --------------------------------------------------------------- */
+figure{margin:0}
+figcaption{font:400 13.5px/1.5 var(--ui);color:var(--mut);margin-top:10px}
+figcaption .cap{color:var(--body)}
+figcaption .cr{color:var(--mut)}
+figure.lead{margin:calc(-1 * var(--s4)) 0 var(--s3)}
+figure.lead img{width:100%;aspect-ratio:16/7;object-fit:cover}
+figure.lead figcaption{max-width:var(--max);margin:10px auto 0;padding:0 var(--gut)}
+.poster img{border:1px solid var(--rule)}
+.pp-fig{margin:var(--s3) 0;max-width:640px}
+.pp-fig svg{width:100%;height:auto;border:1px solid var(--rule)}
+
+/* 8 display numerals ------------------------------------------------------ */
+dl.stats{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:var(--s1);margin:0 0 var(--s3);
+ padding:var(--s1) 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+dl.stats div{min-width:0}
+dl.stats dt{display:flex;align-items:baseline;gap:6px;flex-wrap:wrap}
+dl.stats .n{font:700 clamp(36px,4.2vw,52px)/1 var(--disp);color:var(--gd)}
+dl.stats .u{font:600 15px/1 var(--ui);color:var(--gd)}
+dl.stats dd{margin:8px 0 0;font:400 14px/1.4 var(--ui);color:var(--mut)}
+.lib{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:var(--s1)}
+.lib-num{grid-column:1 / span 4;align-self:start;position:sticky;top:var(--s2)}
+.lib-num .n{display:block;font:700 clamp(96px,14vw,184px)/.86 var(--disp);color:var(--gd);letter-spacing:-.03em}
+.lib-num .l{display:block;font:600 18px/1.3 var(--ui);font-variant:all-small-caps;letter-spacing:.12em;color:var(--ink);margin-top:14px}
+.lib-text{grid-column:5 / span 8;min-width:0}
+
+/* 9 article treatments ---------------------------------------------------- */
+/* Forty years: text beside the invitation */
+.two{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:var(--s2)}
+.two .col-text{grid-column:1 / span 7;min-width:0}
+.two .col-fig{grid-column:8 / span 5;align-self:start}
+/* Fruit fly gallery */
+.fly-top{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:var(--s2);align-items:start}
+.fly-top .pf.big{grid-column:1 / span 6}
+.fly-top .fly-text{grid-column:7 / span 6;min-width:0}
+.fly-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--s2);margin-top:var(--s3)}
+.pf-img{display:block;background:#fff;border:1px solid var(--rule);box-shadow:0 2px 8px rgba(20,24,15,.08);
+ transition:transform var(--t),box-shadow var(--t)}
+.pf-img:hover,.pf-img:focus-visible{transform:translateY(-4px);box-shadow:0 12px 26px rgba(20,24,15,.16)}
+.pf figcaption{display:flex;flex-direction:column;align-items:flex-start;gap:4px;margin-top:14px}
+.pf-name{font:700 21px/1.2 var(--disp);color:var(--ink)}
+.pf.big .pf-name{font-size:28px}
+.pf-link{font:600 14px/1.3 var(--ui)}
+/* Dabyminga, Bendigo Bank plum */
+.sec.bbblock{background:var(--plum);color:#fff;padding-top:0}
+.bbstrip{background:#fff;padding:18px var(--gut);margin:0 0 var(--s3);display:flex;gap:24px;align-items:center;justify-content:center;flex-wrap:wrap;border-bottom:1px solid var(--rule)}
+.bbstrip img{width:240px}
+.bbstrip p{margin:0;font:600 13px/1.4 var(--ui);letter-spacing:.14em;text-transform:uppercase;color:var(--plum)}
+.bbblock .ah.withlogo{display:flex;gap:var(--s2);align-items:center;max-width:none}
+.bbblock img.bb{width:168px;height:168px;flex:none;border:4px solid #fff;border-radius:50%}
+.bbblock h2,.bbblock p,.bbblock .kick{color:#fff}
+.bbblock .kick{color:#f1cfe0}
+.bbblock p.first::first-letter{color:#fff}
+.bbblock a{color:#fff}
+.bbblock a:hover{color:#f1cfe0}
+.bbblock .totoc a{color:#f1cfe0}
+.endlogo{margin:var(--s2) 0 0}
+.endlogo img{width:150px;background:#fff;padding:8px}
+/* Serrated tussock, the Working Party's colours */
+.sec.vs{padding:0 0 var(--s4);background:#fff}
+.vband{background:var(--vs);padding:var(--s4) 0 var(--s3)}
+.vband .kick{color:#a9cf9f}
+.vband h2{color:#fff}
+.vlead{max-width:1280px;margin:0 auto}
+.vlead img{width:100%;aspect-ratio:16/7;object-fit:cover}
+.vlead figcaption{max-width:var(--max);margin:10px auto 0;padding:0 var(--gut)}
+.vs dl.vstats{grid-template-columns:repeat(2,minmax(0,1fr));max-width:var(--measure);margin-top:var(--s3);border-color:#c9d9c4}
+.vs dl.vstats .n,.vs dl.vstats .u{color:var(--vs)}
+.vs .vlogo{width:150px;margin:0 0 var(--s1);border-top:4px solid var(--vsa);padding-top:20px;box-sizing:content-box}
+.vs p.first::first-letter{color:var(--vsa)}
+.vs a{color:var(--vs)}
+.vs blockquote.pq{border-left-color:var(--vsa)}
+.vs blockquote.pq p{color:var(--vs)}
+.vs .vend{max-width:300px;margin:var(--s2) 0 0}
+.vbody{max-width:var(--measure)}
+/* Forum, the cream panel */
+.sec.panel{border-top:6px solid var(--g)}
+/* Deer, the dark green panel */
+.sec.deer{padding-top:0;background:#fff}
+.deer-panel{background:var(--gdd);color:#fff;padding:var(--s5) 0 var(--s4);margin-bottom:var(--s4)}
+.deer-panel .kick{color:#cfe3ae}
+.deer-panel h2{color:#fff;max-width:20ch}
+.deer-panel blockquote.pq{border-left-color:var(--g);margin:var(--s3) 0 0;max-width:48rem}
+.deer-panel blockquote.pq p{color:var(--cream);font-size:clamp(28px,3.6vw,42px);line-height:1.22}
+/* Neighbours: bold leads */
+/* wawa biik: wide and column photographs, the Biolinks aside, the funding line */
+figure.wide{margin:var(--s3) 0}
+figure.wide img{width:100%;aspect-ratio:3/2;object-fit:cover}
+figure.col{margin:var(--s3) 0;max-width:var(--measure)}
+figure.col img{width:100%}
+.wb-aside{background:var(--cream);border-top:3px solid var(--g);padding:var(--s1) var(--s2) var(--s2);margin:var(--s3) 0;max-width:52rem}
+.wb-aside-in{display:grid;grid-template-columns:200px minmax(0,1fr);gap:var(--s2);align-items:start}
+.wb-logo{display:block}
+.wb-logo img{width:200px}
+.wb-aside p{margin:0 0 12px;font-size:16.5px}
+.wb-url{font:600 15px/1.3 var(--ui)}
+.wb-fund{font:400 14px/1.5 var(--ui);color:var(--mut);border-top:1px solid var(--rule);padding-top:14px;margin-top:var(--s2)!important}
+@media (max-width:640px){.wb-aside{padding:20px 16px}.wb-aside-in{grid-template-columns:minmax(0,1fr);gap:16px}.wb-logo img{width:180px}}
+.nb strong{font:700 15px/1 var(--ui);font-variant:all-small-caps;letter-spacing:.08em;font-size:18px;color:var(--gd)}
+
+/* 10 groups spread -------------------------------------------------------- */
+.spread{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:var(--s3) var(--s2)}
+.grp{min-width:0;border-top:3px solid var(--gd);padding-top:var(--s1);display:flex;flex-direction:column}
+.grp.wide{grid-column:span 6}
+.grp.mid{grid-column:span 4}
+.grp.narrow{grid-column:span 4}
+.grp:nth-child(3){grid-column:span 5}
+.grp:nth-child(4){grid-column:span 4}
+.grp:nth-child(5){grid-column:span 3;border-top-width:1px}
+.grp h3{font:700 clamp(22px,2.2vw,28px)/1.15 var(--disp);color:var(--ink);margin:0}
+.grp.mid h3,.grp.narrow h3{font-size:21px}
+.g-logo{margin:0 0 14px}
+.g-logo img{height:64px;width:auto;max-width:100%}
+.grp.mid .g-logo img{height:72px}
+.g-where{font:600 14px/1.4 var(--ui);color:var(--gd);margin:6px 0 14px!important;font-variant:all-small-caps;letter-spacing:.08em;font-size:16px}
+.g-photo{margin:0 0 16px}
+.g-photo img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.g-text{font-size:16px;line-height:1.6;margin:0 0 16px!important}
+.grp.mid .g-text,.grp.narrow .g-text{font-size:15.5px}
+dl.officers{margin:0 0 18px;padding:12px 0 0;border-top:1px solid var(--rule);font:400 14px/1.45 var(--ui)}
+dl.officers div{display:flex;gap:10px;padding:3px 0}
+dl.officers dt{color:var(--mut);min-width:9.5em}
+dl.officers dd{margin:0;color:var(--ink);font-weight:600}
+.g-act{margin:auto 0 0!important}
+.g-act .btn{font-size:14.5px;padding:11px 16px}
+.gfoot{margin:var(--s3) 0 0;padding-top:var(--s1);border-top:1px solid var(--rule);font:400 16px/1.6 var(--ui);color:var(--body)}
+
+/* 11 what's on ------------------------------------------------------------ */
+.cal-top{display:flex;flex-wrap:wrap;gap:var(--s1);align-items:center;justify-content:space-between;
+ padding:var(--s1) 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);margin-bottom:var(--s3)}
+.cal-top p{margin:0;max-width:52ch;font:400 16px/1.5 var(--ui)}
+.cal-m{margin:0 0 var(--s3)}
+.cal-mh{font:700 30px/1 var(--disp);color:var(--ink);margin:0 0 6px;padding-bottom:12px;border-bottom:3px solid var(--gd)}
+.cal-mh span{font:600 16px/1 var(--ui);color:var(--mut);letter-spacing:.06em}
+ol.cal{list-style:none;margin:0;padding:0}
+.ev{display:grid;grid-template-columns:76px minmax(0,1.15fr) minmax(0,1fr);gap:var(--s1);align-items:start;
+ padding:18px 0;border-bottom:1px solid var(--rule)}
+.tile{display:flex;flex-direction:column;align-items:center;justify-content:center;background:var(--cream);
+ border-top:3px solid var(--g);padding:8px 4px 10px;text-align:center;color:var(--ink)}
+.tile .wd,.tile .mo{font:600 12px/1 var(--ui);letter-spacing:.12em;text-transform:uppercase;color:var(--gd)}
+.tile .d{font:700 34px/1.05 var(--disp);margin:3px 0 2px}
+.ev-t{font:600 18px/1.3 var(--ui);margin:2px 0 6px;color:var(--ink)}
+.ev-t a{color:var(--ink);text-decoration-color:var(--g);text-decoration-thickness:2px}
+.ev-t a:hover{color:var(--gd)}
+.ev-when{font:500 15px/1.4 var(--ui);color:var(--gd);margin:0!important}
+.ev-where p{margin:2px 0 0!important;font:400 15px/1.45 var(--ui)}
+.ev-v{color:var(--ink)}
+.ev-n{color:var(--mut)}
+a.fnref{font:600 11px/1 var(--ui);vertical-align:super;color:var(--mut);text-decoration:none;padding:0 2px}
+a.fnref:hover{color:var(--gd)}
+.fns{margin-top:var(--s3)}
+.fn-h{font:600 15px/1 var(--ui);font-variant:all-small-caps;letter-spacing:.14em;font-size:17px;color:var(--gd);margin:0 0 12px}
+ol.fnlist{margin:0;padding-left:26px;font:400 14.5px/1.55 var(--ui);color:var(--mut);columns:2;column-gap:var(--s2)}
+ol.fnlist li{break-inside:avoid;margin-bottom:6px}
+
+/* 12 ads ------------------------------------------------------------------ */
+.ad{background:var(--gdd);padding:var(--s4) 0}
+.ad-in{max-width:760px;margin:0 auto;padding:0 var(--gut);text-align:center}
+.ad .kick{color:#cfe3ae}
+.ad-acts{margin:0 0 var(--s2)}
+.ad-sheet{display:block;background:#fff;box-shadow:0 22px 50px rgba(0,0,0,.4);transition:transform var(--t)}
+.ad-sheet:hover{transform:translateY(-4px)}
+.ad-sheet img{width:100%}
+
+/* 13 footer --------------------------------------------------------------- */
+.foot{background:var(--ink);color:#cdd4c2;padding:var(--s4) 0 var(--s3);font:400 16px/1.6 var(--ui)}
+.foot a{color:#b6d98a}
+.foot a:hover{color:#fff}
+.foot .btn.light{color:var(--gdd)}
+.fgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--s2)}
+.fgrid p{margin:0 0 12px}
+.fh{font:600 15px/1 var(--ui);font-variant:all-small-caps;letter-spacing:.16em;font-size:17px;color:#9aa58e;margin:0 0 14px}
+.flogos{display:flex;flex-wrap:wrap;gap:var(--s1);align-items:center;margin:var(--s3) 0 0;padding:var(--s1);background:#fff}
+.flogos img{height:72px;width:auto}
+.disc{font-size:13.5px;color:#8c9680;border-top:1px solid #313827;margin:var(--s2) 0 0;padding-top:20px}
+
+/* 14 responsive ----------------------------------------------------------- */
+/* Wide: the sticky contents rail */
+@media (min-width:1100px){
+ .layout{display:grid;grid-template-columns:var(--toc) minmax(0,1fr);border-top:1px solid var(--rule)}
+ .toc-m,.totoc{display:none}
+ .toc-side{display:block;background:var(--cream);border-right:1px solid var(--rule)}
+ .toc-side nav{position:sticky;top:0;max-height:100vh;overflow-y:auto;padding:var(--s2) 22px var(--s2) var(--gut)}
+ .toc-h{font:600 17px/1 var(--ui);font-variant:all-small-caps;letter-spacing:.16em;color:var(--gd);margin:0 0 14px}
+ .toc-side ol{list-style:none;margin:0;padding:0}
+ .toc-side li a{display:block;padding:8px 0 8px 12px;border-left:2px solid transparent;font:500 14px/1.32 var(--ui);color:var(--ink);text-decoration:none}
+ .toc-side li a:hover{color:var(--gd);border-left-color:var(--rule)}
+ .toc-side li a[aria-current]{border-left-color:var(--g);color:var(--gd);font-weight:600}
+ .toc-sub{margin:18px 0 0 12px;font:600 14px/1 var(--ui)}
+ figure.lead figcaption,.vlead figcaption{padding-left:var(--gut)}
+}
+@media (max-width:900px){
+ .two,.fly-top,.lib{grid-template-columns:minmax(0,1fr)}
+ .two .col-text,.two .col-fig,.fly-top .pf.big,.fly-top .fly-text,.lib-num,.lib-text{grid-column:1 / -1}
+ .spread{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .two .col-fig{max-width:460px}
+ .lib-num{position:static}
+ .fly-top .pf.big{max-width:520px}
+ dl.stats{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .grp.wide,.grp:nth-child(3),.grp:nth-child(4),.grp:nth-child(5){grid-column:span 1}
+ .ev{grid-template-columns:72px minmax(0,1fr);grid-template-rows:auto 1fr;row-gap:6px}
+ .tile{grid-row:1 / span 2}
+ .ev-where{grid-column:2}
+ .fly-top .fly-text{order:-1}
+ ol.fnlist{columns:1}
+ .fgrid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:640px){
+ :root{--gut:16px;--s3:36px;--s4:48px;--s5:64px}
+ body{font-size:17px}
+ .mast-bar{padding-top:16px;padding-bottom:14px}
+ .banner{max-width:300px}
+ .mast-photo img{aspect-ratio:4/3}
+ .mast-photo figcaption{text-align:left}
+ .mast-title{padding:var(--s1) var(--gut) 28px}
+ .subblock{grid-template-columns:96px minmax(0,1fr);gap:16px}
+ .subblock img{width:96px}
+ .subblock p{font-size:16.5px}
+ .subblock p.first::first-letter{font-size:50px}
+ .subblock .acts{grid-column:1 / -1}
+ figure.lead img,.vlead img{aspect-ratio:4/3}
+ p.first::first-letter{font-size:54px}
+ blockquote.pq{padding-left:16px}
+ dl.stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 16px}
+ dl.stats div:last-child:nth-child(odd){grid-column:1 / -1}
+ .vs dl.vstats div:last-child:nth-child(odd){grid-column:auto}
+ .fly-row{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+ .fly-row .pf-name{font-size:15px}
+ .fly-row .pf-link{font-size:12.5px}
+ .spread{grid-template-columns:minmax(0,1fr);gap:var(--s3)}
+ dl.officers dt{min-width:8em}
+ .bbblock .ah.withlogo{flex-direction:column;align-items:flex-start;gap:16px}
+ .bbblock img.bb{width:120px;height:120px}
+ .ev{gap:14px;padding:16px 0}
+ .ev{grid-template-columns:62px minmax(0,1fr)}
+ .tile .d{font-size:28px}
+ .vs dl.vstats .n{font-size:34px}
+ .cal-top .btn{width:100%;text-align:center}
+ .acts .btn{flex:1 1 100%;text-align:center}
+ .fgrid{grid-template-columns:1fr}
+ .flogos{justify-content:center}
+ .flogos img{height:56px}
+}
+
+/* 15 motion --------------------------------------------------------------- */
+@media (prefers-reduced-motion:reduce){
+ *,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+ .pf-img:hover,.ad-sheet:hover{transform:none}
+}
+figure.wb-lead img{object-position:center 72%}
+
+/* High Camp, added 22 October 2026. Station nameboard and goods shed signs, after the 1961 photograph. */
+.sec.hc{padding-top:0;background:var(--pap)}
+.hc-band{background:#2a2119;padding:var(--s4) 0 var(--s3)}
+.hc-band .kick{color:#e8c46a}
+.hc-band h2{color:#fff;max-width:18ch}
+.hc-board{display:inline-block;margin:0 0 var(--s2)!important;padding:0 14px;position:relative}
+.hc-board::before,.hc-board::after{content:'';position:absolute;bottom:-26px;width:8px;height:26px;background:#5b4a39}
+.hc-board::before{left:34px}.hc-board::after{right:34px}
+.hc-board span{display:block;background:#f4ecd6;color:#1b1712;border:6px solid #6b2a1e;padding:10px 30px 9px;
+ font:800 clamp(26px,4.4vw,44px)/1 var(--ui);letter-spacing:.14em;text-transform:uppercase;box-shadow:0 10px 24px rgba(0,0,0,.35)}
+.hc-from{display:flex;align-items:center;gap:14px;margin:var(--s1) 0 0!important;font:500 15px/1.4 var(--ui);color:#d9cfbd;max-width:none!important}
+.hc-from img{width:64px;height:auto;background:#fff;border-radius:3px;padding:4px}
+figure.hc-lead{margin:0 0 var(--s3)}
+figure.hc-lead img{width:100%;aspect-ratio:2/1;object-fit:cover}
+figure.hc-lead figcaption{max-width:var(--max);margin:10px auto 0;padding:0 var(--gut)}
+dl.stats.hc-stats .n{color:#6b2a1e;font-size:clamp(28px,3.1vw,40px)}
+.hc-freight{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s1);margin:var(--s2) 0 var(--s3);max-width:44rem}
+.hc-sign{background:#e9b73c;color:#16130e;border:4px solid #16130e;padding:16px 20px 14px;box-shadow:inset 0 0 0 3px #e9b73c,inset 0 0 0 5px #16130e}
+.hc-dir{font:700 14px/1 var(--ui);letter-spacing:.16em;text-transform:uppercase;margin:0 0 10px!important}
+.hc-sign ul{list-style:none;margin:0;padding:0}
+.hc-sign li{font:800 clamp(17px,1.9vw,21px)/1.25 var(--ui);text-transform:uppercase;letter-spacing:.02em}
+.hc-more{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:var(--s2);align-items:start;margin:var(--s3) 0 0}
+.hc-map img{width:100%;border:1px solid var(--rule)}
+.hc-aside{background:var(--cream);border-top:3px solid #6b2a1e;padding:var(--s1) var(--s2) var(--s2)}
+.hc-logo{display:block;margin:0 0 16px}
+.hc-logo img{width:260px}
+.hc-aside p{margin:0 0 12px;font-size:16.5px}
+@media (max-width:640px){
+ .hc-board span{padding:8px 18px 7px;border-width:5px}
+ .hc-freight{grid-template-columns:minmax(0,1fr)}
+ .hc-more{grid-template-columns:minmax(0,1fr)}
+ .hc-aside{padding:20px 16px}
+ figure.hc-lead img{aspect-ratio:3/2}
+}
+
+
+.txt ul{margin:0 0 var(--s2);padding-left:1.2em}.txt li{margin:0 0 .6em}
+.txt h3{margin:var(--s2) 0 .5em}
+.gal{display:grid;gap:10px;margin:var(--s3) 0 var(--s1)}
+.gal figure{margin:0;position:relative;min-width:0}.gal img{width:100%;height:100%;object-fit:cover;display:block}
+.gal.five{grid-template-columns:repeat(4,1fr);grid-auto-rows:minmax(0,190px)}.gal.five figure:first-child{grid-column:span 2;grid-row:span 2}
+.gal.birds{grid-template-columns:repeat(4,1fr)}.gal.birds figure:first-child{grid-column:span 2;grid-row:span 2}.gal.birds figure img{aspect-ratio:4/3}
+.gal figcaption{position:absolute;left:0;right:0;bottom:0;margin:0;padding:22px 10px 8px;color:#fff;font:600 14px/1.3 "Public Sans",sans-serif;background:linear-gradient(transparent,rgba(0,0,0,.72))}
+.gal.two2{grid-template-columns:1fr 1fr}.gal.two2 img{aspect-ratio:4/3}
+.galcr{font:400 13px/1.5 "Public Sans",sans-serif;color:#6b6b60;margin:0 0 var(--s3);max-width:var(--max)}.galcr a{color:inherit}
+.weed{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:var(--s2);align-items:center;padding:var(--s2) 0;border-top:1px solid #d9d5c5;max-width:60rem}
+.weed img{width:100%;aspect-ratio:4/3;object-fit:cover}.weed h3{margin:0 0 .3em}.weed p{margin:0 0 .5em}.weed .cr{font:400 12.5px/1.4 "Public Sans",sans-serif;color:#6b6b60}
+.prof{display:grid;grid-template-columns:auto minmax(0,1fr);gap:var(--s2);border-top:3px solid var(--g);padding:var(--s2) 0;margin:var(--s3) 0;max-width:52rem}
+.prof.nopic{grid-template-columns:minmax(0,1fr)}.prof img{width:120px;height:132px;object-fit:cover}.prof p{margin:0 0 .7em;font-size:17px}.prof h3{margin:0}
+.covers{display:flex;flex-wrap:wrap;gap:var(--s2);margin:var(--s2) 0 var(--s3);align-items:flex-end}.covers a{width:170px;font:600 14px/1.35 "Public Sans",sans-serif}.covers img{width:100%;border:1px solid #d9d5c5;display:block;margin-bottom:8px}
+.tp{display:flex;gap:var(--s2);align-items:center;border-top:3px solid var(--g);padding:var(--s2) 0;margin:var(--s3) 0;max-width:52rem}.tp img{width:190px}.tp p{margin:0}
+@media(max-width:640px){.gal.five,.gal.birds{grid-template-columns:1fr 1fr;grid-auto-rows:auto}.gal.five img{aspect-ratio:4/3}.weed{grid-template-columns:1fr}.tp{flex-direction:column;align-items:flex-start}.covers a{width:44%}}
+/* Two columns for article text on wide screens. Luca chose this over one column on 20 December 2026. */
+@media (min-width:1000px){.txt{max-width:none;columns:2;column-gap:44px}.txt p,.txt li,.txt ul{break-inside:avoid}.txt h3{break-after:avoid;margin-top:0}.txt p{margin-top:0}figure.col,.wb-aside,.prof,.tp,.weed{max-width:none}.ah h2{max-width:none}figure.col.flyer{max-width:460px}.txt:has(>p:only-child){columns:1;max-width:46rem}}
+figure.flyer{max-width:460px}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the articles</a>
+<div id="bar" aria-hidden="true"></div>
+
+<header class="mast" id="top">
+<div class="mast-bar"><img class="banner" src="assets/img/logo-banner.jpg" alt="South West Goulburn Landcare Network" width="1400" height="594" fetchpriority="high"></div>
+<div class="mast-hero">
+<figure class="mast-photo"><img class="eager" src="assets/img/photo-2026-11-lyndale-paddock-walk-1600.jpg" alt="A group of people in hats and jackets walks across a grassy paddock under a cloudy sky." width="1600" height="900" fetchpriority="high" decoding="async"><figcaption><span class="cap">14 November 2026. Lyndale Park, Tallarook.</span> <span class="cr">Photograph: South West Goulburn Landcare Network</span></figcaption></figure>
+<div class="mast-title"><p class="kick">December 2026</p><h1>South West Goulburn Landcare Newsletter</h1></div>
+</div>
+</header>
+
+<section class="intro" aria-label="Subscribe"><div class="in">
+<div class="subblock">
+<img src="assets/img/subscribe-qr-600.png" alt="QR code. Scan it with your phone to subscribe to the newsletter, or go to https://eepurl.com/i824Ok" width="600" height="600" loading="lazy" decoding="async">
+<div>
+<p class="first">Scan the QR code or visit <a href="https://eepurl.com/i824Ok" target="_blank" rel="noopener">https://eepurl.com/i824Ok</a> to receive every issue of the newsletter. It's free, and it's the one place where every event, grant deadline and project across the district is listed on a single page. If you're reading a forwarded copy, this is how to get your own.</p>
+<p class="acts"><a class="btn" href="https://eepurl.com/i824Ok" target="_blank" rel="noopener">Subscribe to the newsletter</a></p>
+</div>
+</div>
+</div></section>
+
+<nav class="toc-m" id="in-this-issue" aria-label="In this issue, collapsible">
+<details><summary>In this issue</summary>
+<ol>
+<li><a href="#lyndale">Lyndale Park: the bush now has a record</a></li>
+<li><a href="#dear">Oh DEAR</a></li>
+<li><a href="#nof">Nature on Farms: fifteen farms, and the works start next year</a></li>
+<li><a href="#wm">Willowmavin: a sugar glider, a sundew and twenty-four pairs of eyes</a></li>
+<li><a href="#dunnart">Fifteen grams, and it eats mice</a></li>
+<li><a href="#forty">Forty years, and a poster to show for it</a></li>
+<li><a href="#soil">Glenaroua wants to know what is under the pasture</a></li>
+<li><a href="#forecast">Will there be feed in March? A free tool that gives you the odds</a></li>
+<li><a href="#birds">2027 is the Year of the Song Birds</a></li>
+<li><a href="#weeds">Summer weeds: what to do, what to leave</a></li>
+<li><a href="#food">Could we grow food together?</a></li>
+<li><a href="#kurk">Four minutes on Kurkuruc Creek</a></li>
+<li><a href="#member">The first member photo is in</a></li>
+<li><a href="#whatson">What&#x27;s on: January to March</a></li>
+<li><a href="#dates">Dates for 2027</a></li>
+<li><a href="#lvi">From Landcare Victoria</a></li>
+<li><a href="#neigh">From our neighbours</a></li>
+<li><a href="#christmas">Merry Christmas, and thank you</a></li>
+</ol></details>
+</nav>
+
+<div class="layout">
+<aside class="toc-side" aria-label="In this issue">
+<nav><p class="toc-h">In this issue</p>
+<ol>
+<li><a href="#lyndale">Lyndale Park: the bush now has a record</a></li>
+<li><a href="#dear">Oh DEAR</a></li>
+<li><a href="#nof">Nature on Farms: fifteen farms, and the works start next year</a></li>
+<li><a href="#wm">Willowmavin: a sugar glider, a sundew and twenty-four pairs of eyes</a></li>
+<li><a href="#dunnart">Fifteen grams, and it eats mice</a></li>
+<li><a href="#forty">Forty years, and a poster to show for it</a></li>
+<li><a href="#soil">Glenaroua wants to know what is under the pasture</a></li>
+<li><a href="#forecast">Will there be feed in March? A free tool that gives you the odds</a></li>
+<li><a href="#birds">2027 is the Year of the Song Birds</a></li>
+<li><a href="#weeds">Summer weeds: what to do, what to leave</a></li>
+<li><a href="#food">Could we grow food together?</a></li>
+<li><a href="#kurk">Four minutes on Kurkuruc Creek</a></li>
+<li><a href="#member">The first member photo is in</a></li>
+<li><a href="#whatson">What&#x27;s on: January to March</a></li>
+<li><a href="#dates">Dates for 2027</a></li>
+<li><a href="#lvi">From Landcare Victoria</a></li>
+<li><a href="#neigh">From our neighbours</a></li>
+<li><a href="#christmas">Merry Christmas, and thank you</a></li>
+</ol>
+<p class="toc-sub"><a href="https://eepurl.com/i824Ok" target="_blank" rel="noopener">Subscribe</a></p></nav>
+</aside>
+<main id="main">
+<section class="sec pap" id="lyndale" aria-labelledby="lyndale-h">
+
+<div class="in"><header class="ah"><p class="kick">Field day, Saturday 14 November</p><h2 id="lyndale-h">Lyndale Park: the bush now has a record</h2></header>
+<div class="txt"><p class="first">On Saturday 14 November, eleven people joined Dr Peter Mitchell at Lyndale Park on Tallarook-Pyalong Road to try a simple way of tracking change: mark a spot, photograph it, then return each year.</p>
+<p>Peter introduced VAST (Vegetation Assets, States and Transitions), the national framework for describing how vegetation has changed over the past 200 years. Its classes range from intact native vegetation to total removal, showing how land management can improve or degrade a site.</p>
+<p>Covram (Condition of Vegetation Rapid Assessment Method) makes the framework practical in the field. From a marked point, take a photograph and rate the site against the VAST classes. The app stores the dated record; repeat the assessment next spring and compare the results.</p></div>
+<figure class="wide"><img src="assets/img/lyndale-photo-point.jpg" alt="A man in a cap holds up a phone to photograph a paddock beside a farm gate." width="1200" height="675" loading="lazy" decoding="async"><figcaption><span class="cap">Recording a photo point at a gate, Lyndale Park.</span> <span class="cr">Photograph: South West Goulburn Landcare Network</span></figcaption></figure>
+<div class="txt"><p>Hosts Chris Doyle and Sally Mounsey showed how the method supports work already under way at Lyndale Park. Since 2024, 19 hectares have been fenced out of grazing, stock removed from Sunday Creek, 11 hectares limed and water piped to troughs so the dams can rest. A degraded dam is being restored as a wetland. Photo points document each site, and the images are stored in a shared Covram project for comparison on the next visit.</p>
+<p>Three participants completed the evaluation. Together, they manage 750 hectares, and two plan to set up their own photo points. One summed up the day: "Great day to spend with someone like Peter who has so much knowledge to share."</p>
+<h3>Why Landcare needs this</h3>
+<p>Much of our work starts with planting a seed. We need to know whether it takes. A dated record shows which plantings succeeded, which fences did their job and where we need to try a different approach. That evidence helps make the next project better. It also shows sponsors and partners whether the hoped-for change is happening, and where damage continues without intervention.</p></div>
+<figure class="col"><img src="assets/img/lyndale-dam.jpg" alt="A farm dam with young eucalypts and rushes along its edge." width="1200" height="900" loading="lazy" decoding="async"><figcaption><span class="cap">A dam at Lyndale Park. Same spot, same time next year.</span> <span class="cr">Photograph: South West Goulburn Landcare Network</span></figcaption></figure>
+<div class="txt"><h3>Got a regular walk?</h3>
+<p>If your walk, school run or stock check takes you past a creek, a reserve or an old paddock tree, make it a photo point. Open Covram's free <a href="https://covram.com.au/download" target="_blank" rel="noopener">Field App</a> and take a photo from the same spot each time. The app overlays your last image on the camera view, helping you line up the next shot. Keep returning, and the photos build into a record of change that anyone can see. A longer run of images also gives funders clear evidence when you seek support for the next project.</p>
+<p>To get started, <a href="mailto:swglandcare@gmail.com?subject=Covram%20and%20Peter%20Mitchell%27s%20notes&amp;body=Hi%20Luca%2C%0A%0APlease%20send%20me%20Peter%20Mitchell%27s%20notes%20from%20the%20Lyndale%20Park%20field%20day.%0A%0AI%20would%20also%20like%20an%20hour%20with%20Covram%20at%20my%20place%3A%20yes%20%2F%20no%0A%0AName%3A%0AProperty%20or%20nearest%20town%3A%0APhone%3A%0A">email the network</a> for Peter's notes or arrange an hour to try Covram at your place.</p></div>
+<p class="wb-fund">The Goulburn Broken Catchment Management Authority's Climate-Smart Agriculture program funded the day.</p>
+<p class="totoc"><a href="#in-this-issue">Contents</a></p></div></section>
+<section class="sec cream" id="dear" aria-labelledby="dear-h">
+<figure class="lead"><img src="assets/img/oh-dear-illustration-1600.jpg" alt="Illustration: a man sticks a DEAR label over older department names on the door of a white farm ute." width="1600" height="900" loading="lazy" decoding="async"><figcaption><span class="cap">Nine names since 1986.</span> <span class="cr">Illustration: made with Google Gemini</span></figcaption></figure>
+<div class="in"><header class="ah"><p class="kick">The department, renamed</p><h2 id="dear-h">Oh DEAR</h2></header>
+<div class="txt"><p class="first">Victoria has a new government, and DEECA has a new name. The Department of Energy, Environment and Climate Action lasted a month short of four years. Since 1 December, it has been DEAR: the Department of Energy, Agriculture and Resources.</p>
+<p>Yes, DEAR. Every letter to the department now opens "Dear DEAR". Somewhere in Melbourne, a public servant answers the phone with "DEAR, how can I help?" and waits for the caller to stop laughing.</p>
+<p>Landcare turned forty this year. Over that time, the department that has looked after it has been CFL, DCE, DCNR, DNRE, DSE, DEPI, DELWP, DEECA and now DEAR. Nine names in forty years. Some tubestock seedlings planted at the start of that run may still be standing, long after the letterheads changed.</p>
+<p>It is another boon year for sign makers and merchandisers. Picture the polo shirts, the utes with a decal on every door, the stubby holders ordered by the pallet in 2023. If you own a DELWP cap, hang on to it. At this rate, it is an antique.</p>
+<p>In October, this newsletter ran an article called <a href="https://swglandcare.org.au/newsletters/october-2026#deer" target="_blank" rel="noopener">"Deer: yours to shoot, no one's to manage"</a>. Now DEAR manages us.</p>
+<p>The environment gets a department of its own: Environment and Public Land. DEPL. Nobody can pronounce it, so perhaps this one will last.</p>
+<h3>What changed</h3>
+<p>DEAR replaces DEECA, with Kate Houghton, who ran DEECA, staying on as secretary. A separate Department of Environment and Public Land will be set up under Lee Miezis, now chief executive of Parks Victoria. The change is staged to avoid disruption during the fire season. Cindy McLeish is the Minister for Environment and Emma Kealy the Minister for Agriculture.</p>
+<p>For Landcare, little changes this summer. DEAR will run the Victorian Landcare Program, which funds facilitators and the annual grants, for now, but it is not yet clear which department will keep it. Groups with a 2027 Victorian Landcare Grant can expect to report quarterly. Landcare Victoria has asked the new government to secure funding for the program.</p></div>
+<p class="totoc"><a href="#in-this-issue">Contents</a></p></div></section>
+<section class="sec pap" id="nof" aria-labelledby="nof-h">
+
+<div class="in"><header class="ah"><p class="kick">Biolinks Alliance, Tooborac, 25 November</p><h2 id="nof-h">Nature on Farms: fifteen farms, and the works start next year</h2></header>
+<div class="txt"><p class="first">Fifteen farms across central and western Victoria will put nature-friendly farming into practice over the next two years. Chosen this year by Biolinks Alliance for Nature on Farms, a program under the Australian Government's Future Drought Fund, the farms will demonstrate how practical changes can benefit both the land and farm operations. The closest site is in Tooborac, where plans include restoring creeks and gullies and repairing how water moves across the property.</p>
+<p>On Wednesday 25 November, the seventeen program partners met at the Biolinks office in Tooborac. The group brings together Landcare networks, councils, catchment management authorities and Traditional Owner groups. South West Goulburn is one of them.</p>
+<p>The work spans five areas: connectivity, wetlands and dams, native grasslands, hydrologic repair, and threatened and rare species. On the ground, that could mean fencing dams, planting shelterbelts, protecting paddock trees, installing leaky weirs in eroding gullies or using rotational grazing. The tools are familiar, but seeing them work on a neighbour's farm can turn a good idea into something a farmer is ready to try.</p></div>
+<figure class="wide"><img src="assets/img/lyndale-dam-field-day-2025.jpg" alt="People stand around the edge of a farm dam listening to a speaker." width="1100" height="825" loading="lazy" decoding="async"><figcaption><span class="cap">Farmers looking over a neighbour&#x27;s dam: Lyndale Park, 2025.</span> <span class="cr">Photograph: South West Goulburn Landcare Network</span></figcaption></figure>
+<div class="txt"><p>Good ideas can falter in the gap between deciding and doing. Sophie Bickford and Aviya Naccarella of Biolinks illustrated this by mapping what "start composting" asks of a household: fourteen steps, from buying the bin to stirring it for as long as you own it. The group used the same approach for a shelterbelt and a farm dam. Order tubestock a season ahead. Find the money for fencing. Move the trough. Keep stock off for years. Each step brings its own hurdle. The field days will help farmers plan their way through them.</p>
+<p>Connor Beven of Project Platypus brought a BirdWeather PUC, a weatherproof recorder about the size of a fist. It listens around the clock and identifies birds by their calls. Set one on a fence post before the work and leave it there afterwards, and the recordings could help show which birds return as the site changes.</p>
+<p>On-ground works are planned for 2027 and 2028, with field days on the farms beforehand. From February, the network will join two planning committees: one for events and another for the work and its monitoring. Biolinks can also bring an expert speaker to an event in our district.</p>
+<p>What would bring you to Tooborac: dams, gullies, grazing or paddock trees? <a href="mailto:swglandcare@gmail.com?subject=A%20Nature%20on%20Farms%20field%20day&amp;body=Hi%20Luca%2C%0A%0AThe%20field%20day%20I%20would%20come%20to%20is%20about%3A%20dams%20%2F%20gullies%20%2F%20grazing%20%2F%20paddock%20trees%20%2F%20something%20else%3A%0A%0AName%3A%0ANearest%20town%3A%0A">Email the network</a>, or read more at <a href="https://biolinksalliance.org.au/nature-on-farms" target="_blank" rel="noopener">Biolinks Alliance</a>.</p></div>
+<p class="totoc"><a href="#in-this-issue">Contents</a></p></div></section>
+<section class="sec cream" id="wm" aria-labelledby="wm-h">
+<figure class="lead"><img src="assets/img/willowmavin-walk.jpg" alt="Seven people stand in long grass with a railway sign reading LESLIE behind them." width="1004" height="532" loading="lazy" decoding="async"><figcaption><span class="cap">3 November 2026. The wildflower walk at Hidden Valley.</span> <span class="cr">Photograph: Paul Pico</span></figcaption></figure>
+<div class="in"><header class="ah"><p class="kick">Willowmavin Landcare, November</p><h2 id="wm-h">Willowmavin: a sugar glider, a sundew and twenty-four pairs of eyes</h2></header>
+<div class="txt"><p class="first">Willowmavin Landcare headed out three times in November, and each outing added to its picture of local nature.</p>
+<p>Ten people joined the group's BioBlitz on Sunday 1 November. Their records ranged from echidnas to milkmaids, violets, geraniums, pale vanilla lily, blue pimpernel and rice flower.</p>
+<p>On Cup Day, two days later, nine people walked the railway reserve at Hidden Valley with Norbert Ryan. The list of wildflowers was long: chocolate lilies, milkmaids, common everlasting, bluebells, common heath, yam daisy, nodding greenhood, sundew, eutaxia and running postman.</p></div>
+<div class="gal two2"><figure><img src="assets/img/wm-flower.jpg" alt="A round head of small bright blue flowers in grass." loading="lazy"><figcaption>BioBlitz, 1 November</figcaption></figure><figure><img src="assets/img/wm-creek.jpg" alt="A small creek running over rock ledges with ferns along the bank." loading="lazy"><figcaption>BioBlitz, 22 November</figcaption></figure></div><p class="galcr">Photographs: Leanne Cassar.</p>
+<div class="txt"><p>Five returned for the BioBlitz on Sunday 22 November and found a sugar glider. They also recorded sundew, bidgee-widgee, fishbone water fern, kangaroo grass and grey everlasting, alongside white clover.</p>
+<p>A BioBlitz is simple: walk a patch, photograph what lives there and log each find. It takes a few hours on a Sunday morning, with lunch shared afterwards. Over time, the records build a picture of the group's biolink and help guide where the next planting can connect most effectively.</p>
+<p>The month's outings closed with a joint Landcare Christmas party at Broadford on 29 November, attended by seventeen people from four groups.</p>
+<p>To hear about the next BioBlitz, <a href="mailto:swglandcare@gmail.com?subject=The%20next%20Willowmavin%20BioBlitz&amp;body=Hi%20Luca%2C%0A%0APlease%20let%20me%20know%20when%20the%20next%20Willowmavin%20BioBlitz%20is%20on.%0A%0AName%3A%0ANearest%20town%3A%0A">email the network</a>.</p></div>
+<p class="totoc"><a href="#in-this-issue">Contents</a></p></div></section>
+<section class="sec pap" id="dunnart" aria-labelledby="dunnart-h">
+
+<div class="in"><header class="ah"><p class="kick">Emily Scicluna at Kyneton, 20 November</p><h2 id="dunnart-h">Fifteen grams, and it eats mice</h2></header>
+<div class="gal five"><figure><img src="assets/img/g-03-hand-geelong-wynrussell-ccbync.jpg" alt="A fat-tailed dunnart resting in an open palm." width="1000" height="653" loading="lazy"><figcaption>Fully grown, near Geelong</figcaption></figure><figure><img src="assets/img/g-01-face-fuller-cc0.jpg" alt="A dunnart&#x27;s face with large black eyes and big ears." width="1000" height="668" loading="lazy"></figure><figure><img src="assets/img/g-05-fingers-kiata-vic-ccby.jpg" alt="A dunnart held between fingers, facing the camera." width="1000" height="989" loading="lazy"></figure><figure><img src="assets/img/g-04-grass-victoria-isaacclarey-ccbync.jpg" alt="A dunnart among dry grass tussocks." width="1000" height="667" loading="lazy"></figure><figure><img src="assets/img/g-06-habitat-fawkner-basalt-grassland-ccbysa.jpg" alt="Kangaroo grass seed heads against a blue sky." width="1000" height="667" loading="lazy"><figcaption>Basalt grassland</figcaption></figure></div><p class="galcr">Photographs: <a href="https://www.inaturalist.org/observations/261220843" target="_blank" rel="noopener">Wyn Russell</a> (CC BY-NC), <a href="https://commons.wikimedia.org/wiki/File:Sminthopsis_crassicaudata_76834990.jpg" target="_blank" rel="noopener">Richard Fuller</a> (CC0), <a href="https://www.inaturalist.org/photos/441478919" target="_blank" rel="noopener">jaimshae</a> (CC BY), <a href="https://www.inaturalist.org/observations/108424891" target="_blank" rel="noopener">Isaac Clarey</a> (CC BY-NC), <a href="https://commons.wikimedia.org/wiki/File:Kangaroo_grass_(Themeda_Triandra)_at_Bababi_Djinanang_native_grassland_Fawkner_(6335940810).jpg" target="_blank" rel="noopener">grassland, Wikimedia Commons</a> (CC BY-SA).</p>
+<div class="txt"><p class="first">The fat-tailed dunnart weighs just 15 grams. "That's as much as three grapes," Dr Emily Scicluna told the Biolinks Alliance annual meeting at Kyneton on Friday 20 November.</p>
+<p>At night, it hunts insects, skinks and geckos. Emily has seen dunnarts kill house mice bigger than themselves. In winter, a dunnart may share a nest with mice for warmth, then hunt them when the weather turns.</p>
+<p>In open grassland, dunnarts shelter beneath basalt rocks or logs, then hunt in the bare spaces between tussocks. Less than one per cent of Victoria's basalt grassland remains, Emily said. The fat-tailed dunnart is the last of the small ground-dwelling native mammals once found there.</p>
+<p>"It doesn't need a pristine environment," she said. "They can do really well alongside sheep grazing, but they can't persist in cropped landscapes." Tall phalaris can shut dunnarts out, but so can a paddock left with neither stock nor fire.</p>
+<p>The species was considered common until 2023, when Victoria <a href="https://bio-prd-naturekit-public-data.s3.ap-southeast-2.amazonaws.com/actionstmts/Fat-tailed_Dunnart_AS_11072.pdf" target="_blank" rel="noopener">listed it as vulnerable</a> on Emily's application. At Werribee, a 1970s survey caught more than 700 over four years. Emily searched the same ground for twelve months, checking 180 roof tiles and turning 250 rocks each month, but found none. Males live less than a year, so one poor season can leave a population exposed. Cats, foxes and black rats add further pressure.</p>
+<h3>Could they still be here?</h3>
+<p>Emily pointed to old museum records around Kyneton and animals still found from Bendigo west. The official map shows a gap across central Victoria, but she doubts it proves the dunnart is absent.</p>
+<p>You can help check whether dunnarts are still present. Lay a few terracotta roof tiles flat in open, grassy, grazed country and leave them for two months before lifting them. Look for droppings too: they are larger than a mouse's and scattered around. Record sightings on <a href="https://www.inaturalist.org/taxa/40205-Sminthopsis-crassicaudata" target="_blank" rel="noopener">iNaturalist</a>. If your cat brings in a dead one, put it in the freezer and <a href="mailto:swglandcare@gmail.com?subject=A%20dunnart%2C%20perhaps&amp;body=Hi%20Luca%2C%0A%0AI%20think%20I%20have%20found%20a%20fat-tailed%20dunnart%2C%20or%20signs%20of%20one.%0A%0AWhat%20I%20found%3A%0AWhere%20%28a%20map%20pin%20helps%29%3A%0AName%3A%0APhone%3A%0A">email the network</a>.</p>
+<p>With funding, Emily hopes to run a citizen science search with Biolinks Alliance in 2027.</p></div>
+<aside class="prof nopic"><div><p class="kick">About the researcher</p><h3>Dr Emily Scicluna</h3><p>Emily is a research fellow in the School of BioSciences at the University of Melbourne. Her doctorate, from La Trobe University in 2023, was on the fat-tailed dunnart, and she applied for the listing that now protects it.</p><p><a href="https://doi.org/10.1071/RS26004" target="_blank" rel="noopener">Read the 2026 paper behind her talk</a>, on the destruction of Victoria's grasslands and the fate of the dunnart. <a href="https://findanexpert.unimelb.edu.au/profile/1030367-emily-scicluna" target="_blank" rel="noopener">Her university page</a> lists her other work and how to contact her, and <a href="https://theconversation.com/profiles/emily-scicluna-1418706" target="_blank" rel="noopener">her profile at The Conversation</a> has her photo and her own account of getting the species listed.</p></div></aside>
+<p class="totoc"><a href="#in-this-issue">Contents</a></p></div></section>
+<section class="sec cream" id="forty" aria-labelledby="forty-h">
+
+<div class="in"><header class="ah"><p class="kick">Euroa, Friday 23 October</p><h2 id="forty-h">Forty years, and a poster to show for it</h2></header>
+<div class="txt"><p class="first">More than 70 people gathered at the Seven Creeks Hotel in Euroa on Friday 23 October to mark forty years of Landcare in the Goulburn Broken catchment. Hosted by the Goulburn Broken Catchment Management Authority, the celebration brought generations together. John Gilson cut the cake alongside some of the youngest volunteers.</p>
+<p>Eight networks brought posters: Up2Us, Upper Goulburn, Hughes Creek, Goulburn Murray, Euroa Arboretum, Strathbogie Ranges, G2G and South West Goulburn.</p></div>
+<figure class="col"><a href="https://swglandcare.org.au/library" target="_blank" rel="noopener"><img src="assets/img/forty-years-poster.jpg" alt="The South West Goulburn Landcare Network poster for 40 Years of Landcare." width="1000" height="1416" loading="lazy" decoding="async"></a><figcaption><span class="cap">Our poster, shown at Euroa on 23 October 2026.</span> <span class="cr">Poster: South West Goulburn Landcare Network</span></figcaption></figure>
+<div class="txt"><p>Our poster puts the scale of that work in numbers: 79,000 volunteer hours, valued at $3.3 million at the standard rate; 9,700 attendances at 266 events; 213 members in 2024-25; and 141 active volunteers. In 2020 alone, 615 students attended a Birds of Prey talk. It also features Swift Parrots feeding in flowering box and more than 150 Southern Greater Gliders on record.</p>
+<p>The volunteer hours are estimates, pieced together from event records in the archive. Nobody kept a timesheet in 1995. And the total is conservative: it leaves out every hour members have spent on their own fences, weeds and creeks.</p>
+<p><a href="https://pub-29dae901eb3a4181a391a7ad2da51560.r2.dev/library/Regional_Landcare-History_Forty-Years-of-Landcare-Poster-South-West-Goulburn-Landcare-Network_SWGLN_2026.pdf" target="_blank" rel="noopener">Download our poster</a> to display in your hall or take to a show. All eight network posters are in our <a href="https://swglandcare.org.au/library" target="_blank" rel="noopener">Library</a>, under Landcare &amp; community.</p></div>
+<p class="totoc"><a href="#in-this-issue">Contents</a></p></div></section>
+<section class="sec pap" id="soil" aria-labelledby="soil-h">
+
+<div class="in"><header class="ah"><p class="kick">Glenaroua Land Management Group</p><h2 id="soil-h">Glenaroua wants to know what is under the pasture</h2></header>
+<div class="txt"><p class="first">Soil moisture probes could soon give farmers across our district a clearer picture of what is happening beneath their pastures. Members of the Glenaroua Land Management Group agreed to pursue the project at their quarterly meeting at the Glenaroua fire shed on Thursday 19 November, with Dave Dixon leading the work.</p>
+<p>Kerri Robson and Damien Gerrans of the Gecko CLaN Landcare Network explained how the system works. Each station combines a solar weather station with a probe that measures soil moisture and temperature every 10 centimetres, down to about 80 centimetres. In pasture, the probe's top sits below the surface, safely out of reach of harrows and mowers.</p></div>
+<figure class="wide"><img src="assets/img/glenaroua-fire-shed.jpg" alt="Two people talk outside a country fire shed with a red tanker parked beside it and a meeting under way inside." width="1200" height="900" loading="lazy" decoding="async"><figcaption><span class="cap">The quarterly meeting at the Glenaroua fire shed, 19 November 2026.</span> <span class="cr">Photograph: South West Goulburn Landcare Network</span></figcaption></figure>
+<div class="txt"><p>These readings can help farmers judge when the soil is warm enough to sow, match stocking rates to the moisture stored below ground, time urea applications and watch for frost. Dung beetles become active at 16 degrees. On total fire ban days, the Country Fire Authority can also use local wind readings.</p>
+<h3>You do not need a probe in your own paddock</h3>
+<p>Find the station with soil, rainfall and pasture most like yours, and use its readings as a guide to your own ground. A probe can serve farms with similar conditions, which makes the spread of sites important. The group hopes to place one on the volcanic strip and one or two more on the sedimentary country, where rainfall varies by about 100 millimetres from north to south. Agriculture Victoria's map shows no sites in our district today. It has offered a first station through Farming Forecaster, its project to turn soil readings into pasture growth forecasts.</p>
+<p>As the project moves ahead, South West Goulburn Landcare will make the readings available to everyone in the district. That is one to look forward to in 2027.</p>
+<p>Cost is the main hurdle. Gecko CLaN budgets $7,000 to $8,000 per site over three years for equipment, installation and a data subscription. Once the subscription ends, so does access to the readings.</p>
+<h3>Could your paddock host one?</h3>
+<p><a href="mailto:swglandcare@gmail.com?subject=A%20soil%20moisture%20site&amp;body=Hi%20Luca%2C%0A%0AI%20may%20have%20a%20paddock%20for%20a%20soil%20moisture%20probe.%0A%0AMap%20pin%20%28paste%20the%20Google%20Maps%20link%29%3A%0APasture%2C%20how%20long%20it%20has%20been%20down%2C%20how%20it%20is%20grazed%3A%0APhone%20company%20and%20bars%20in%20that%20paddock%3A%0ARidges%2C%20gullies%20or%20wet%20patches%20nearby%3A%0AHappy%20for%20the%20readings%20to%20be%20public%3A%20yes%20%2F%20no%0A%0AName%3A%0APhone%3A%0A">Email the network</a> with these details so we can assess whether your paddock would make a suitable site:</p>
+<ul><li>A map pin. In Google Maps, press and hold on the paddock, then copy the link. This tells us the soil type, rainfall zone, and how far you are from other sites.</li><li>What the pasture is, how long it has been down and how it is grazed. The probe needs established, grazed pasture that will stay put for years.</li><li>Your phone company and how many bars you get in that paddock. The station sends its readings over the mobile network.</li><li>Where the ridges, gullies and wet patches are. The site should be typical of the surrounding country.</li><li>Whether you are happy for the readings to be public. Your neighbours will be using them.</li></ul></div>
+<p class="totoc"><a href="#in-this-issue">Contents</a></p></div></section>
+<section class="sec cream" id="forecast" aria-labelledby="forecast-h">
+
+<div class="in"><header class="ah"><p class="kick">Farming Forecaster</p><h2 id="forecast-h">Will there be feed in March? A free tool that gives you the odds</h2></header>
+<div class="txt"><p class="first">Farming Forecaster combines soil-moisture readings from beneath a paddock with GrassGro, CSIRO's pasture model, to estimate green feed over the next three to four months. It is free to use. Baynton is the nearest site: <a href="https://farmingforecaster.com.au" target="_blank" rel="noopener">farmingforecaster.com.au</a>.</p></div>
+<figure class="wide"><img src="assets/img/glenaroua-pasture.jpg" alt="Green pasture under a blue sky with scattered cloud and a big gum at the edge." width="1400" height="1050" loading="lazy" decoding="async"><figcaption><span class="cap">Plenty of feed: Glenaroua Station, June 2026.</span> <span class="cr">Photograph: South West Goulburn Landcare Network</span></figcaption></figure>
+<div class="txt"><h3>How good is it?</h3>
+<p>Nobody has published a score for how often it is right, so treat the forecast as odds. It starts with today's soil moisture and tests it against weather from about 30 past years. The chart shows outcomes in dry, average and good years. If even the middle line falls below what your stock need, you can see the risk while there is still time to act. <a href="https://nrmsouth.org.au/wp-content/uploads/2024/05/FF-warning-signs-factsheet.pdf" target="_blank" rel="noopener">This two-page guide</a> shows how to read it.</p>
+<p>That is where the forecast can help. Selling or moving stock a month earlier, when the odds point to a feed shortage, can leave cover on the paddock and protect the soil until the rain returns.</p>
+<h3>Where it is going</h3>
+<p>CSIRO launched the tool in 2020 with graziers on the Monaro and the New South Wales tablelands. Tasmania has 46 sites. Victoria's first four came online this year at Joel South, Baynton, Warrenbayne and Bairnsdale. Another 13 are planned across the state over the next year, led by NRM South with money from the Australian Government's Future Drought Fund. Glenaroua has asked to host one. The closer a site is to your country, the more relevant its forecast is to your paddock.</p></div>
+<p class="totoc"><a href="#in-this-issue">Contents</a></p></div></section>
+<section class="sec pap" id="birds" aria-labelledby="birds-h">
+
+<div class="in"><header class="ah"><p class="kick">Goulburn Broken catchment</p><h2 id="birds-h">2027 is the Year of the Song Birds</h2></header>
+<div class="gal birds"><figure><img src="assets/img/g-flame-robin.jpg" alt="A Flame Robin with a bright orange breast on a twig." width="1000" height="667" loading="lazy"><figcaption>Flame Robin</figcaption></figure><figure><img src="assets/img/g-superb-fairy-wren.jpg" alt="A male Superb Fairy-wren, bright blue and black." width="1000" height="611" loading="lazy"><figcaption>Superb Fairy-wren</figcaption></figure><figure><img src="assets/img/g-golden-whistler.jpg" alt="A Golden Whistler, yellow with a black head and white throat." width="1000" height="667" loading="lazy"><figcaption>Golden Whistler</figcaption></figure><figure><img src="assets/img/g-eastern-yellow-robin.jpg" alt="An Eastern Yellow Robin clinging to a trunk." width="1000" height="667" loading="lazy"><figcaption>Eastern Yellow Robin</figcaption></figure><figure><img src="assets/img/g-diamond-firetail.jpg" alt="A Diamond Firetail with white-spotted flanks at water." width="1000" height="747" loading="lazy"><figcaption>Diamond Firetail</figcaption></figure><figure><img src="assets/img/g-hooded-robin.jpg" alt="A black and white Hooded Robin on a branch." width="1000" height="632" loading="lazy"><figcaption>Hooded Robin</figcaption></figure><figure><img src="assets/img/g-speckled-warbler.jpg" alt="A streaked Speckled Warbler on a branch." width="1000" height="751" loading="lazy"><figcaption>Speckled Warbler</figcaption></figure><figure><img src="assets/img/g-grey-crowned-babbler.jpg" alt="A Grey-crowned Babbler on a sloping branch." width="1000" height="667" loading="lazy"><figcaption>Grey-crowned Babbler</figcaption></figure><figure><img src="assets/img/g-striated-pardalote.jpg" alt="A tiny Striated Pardalote on peeling bark." width="1000" height="667" loading="lazy"><figcaption>Striated Pardalote</figcaption></figure></div><p class="galcr">Photographs: <a href="https://www.inaturalist.org/observations/122897110" target="_blank" rel="noopener">Sclizz</a> (CC BY-NC), <a href="https://www.inaturalist.org/observations/195652444" target="_blank" rel="noopener">Ron Greer</a> (CC BY-NC), <a href="https://www.inaturalist.org/observations/141769496" target="_blank" rel="noopener">lrathbone</a> (CC BY-NC), <a href="https://www.inaturalist.org/observations/117107278" target="_blank" rel="noopener">lrathbone</a> (CC BY-NC), <a href="https://www.inaturalist.org/observations/209216883" target="_blank" rel="noopener">Rodger Tarker</a> (CC BY-NC), <a href="https://www.inaturalist.org/observations/92543228" target="_blank" rel="noopener">Matt Campbell</a> (CC BY-NC), <a href="https://www.inaturalist.org/observations/333842000" target="_blank" rel="noopener">Keith Morris</a> (CC BY-NC), <a href="https://www.inaturalist.org/observations/31659146" target="_blank" rel="noopener">Andrew Allen</a> (CC BY), <a href="https://www.inaturalist.org/observations/189615645" target="_blank" rel="noopener">Suzanne B</a> (CC BY-NC).</p>
+<div class="txt"><p class="first">Each year, the Goulburn Broken Catchment Management Authority chooses a nature theme and explores it month by month. Past themes include the Year of the Paddock Tree, the Frog and the Tree Hollow. This year is the Raptor; next year, the song birds.</p>
+<h3>What it means for you</h3>
+<p>There is nothing to join and no grant attached. The aim is simply to notice more of the wildlife around us. Songbirds can also tell you whether a planting is providing useful habitat. If small birds have moved in, there is cover for them; if they have not, the planting may need more shrubs.</p>
+<p>Choose a patch you planted, or one you are thinking of fencing, and spend 20 minutes there each season with the free <a href="https://birdata.birdlife.org.au" target="_blank" rel="noopener">Birdata</a> app. Record what you see. After a year, you will know which birds use the site, and have a record to support your next grant application.</p>
+<h3>What brings them back</h3>
+<p>Plant trees and shrubs, and keep stock off while they establish. In a <a href="https://doi.org/10.1080/01584197.2022.2106875" target="_blank" rel="noopener">2022 review</a> of birds on farms, Professor David Lindenmayer reports that doubling native tree and shrub cover across a landscape triples the number of bird species. <a href="https://doi.org/10.1371/journal.pone.0034527" target="_blank" rel="noopener">An earlier study</a> by his team found that different birds use different habitats. Hooded Robins and Grey-crowned Babblers favoured natural regrowth, while Flame Robins and Speckled Warblers were seen most often in plantings. Where possible, protect regrowth as well as establishing new plantings.</p>
+<p>Nest boxes were less effective, as starlings, bees and common parrots often occupied them first. Our <a href="https://swglandcare.org.au/library/nest-boxes" target="_blank" rel="noopener">nest box kit</a> includes a small box with a tube designed for the Striated Pardalote.</p></div>
+<aside class="prof"><img src="assets/img/lindenmayer.jpg" alt="Portrait of David Lindenmayer"><div><p class="kick">Who is David Lindenmayer?</p><h3>Counting birds on farms for decades</h3><p>Professor Lindenmayer is an ecologist at the Australian National University in Canberra. He runs long-term studies that go back to the same places year after year, and was research director of its Sustainable Farms program. He was made an Officer of the Order of Australia in 2014. <a href="https://fennerschool.anu.edu.au/people/academics/professor-david-lindenmayer" target="_blank" rel="noopener">His university page</a> has more, and our <a href="https://swglandcare.org.au/library" target="_blank" rel="noopener">Library</a> lists many of his papers.</p><p class="galcr">Portrait: Charlotte1847, Wikimedia Commons, CC BY-SA.</p></div></aside>
+<div class="txt"><h3>Find out who lives at your place</h3>
+<p>These guides are free in our <a href="https://swglandcare.org.au/library" target="_blank" rel="noopener">Library</a>. Select a cover to open it.</p></div>
+<div class="covers"><a href="https://pub-29dae901eb3a4181a391a7ad2da51560.r2.dev/library/Regional_Birds_Birds-of-the-Grey-Box-Grassy-Woodlands_GBCMA_2025.pdf" target="_blank" rel="noopener"><img src="assets/img/cover-bird-book.jpg" alt="Cover of The Bird Book: thirty birds of our box woodlands">The Bird Book: thirty birds of our box woodlands</a><a href="https://pub-29dae901eb3a4181a391a7ad2da51560.r2.dev/library/Mitchell_Birds_Birds-of-the-Lower-King-Parrot-Valley_StrathCreekLandcare_2007.pdf" target="_blank" rel="noopener"><img src="assets/img/cover-king-parrot.jpg" alt="Cover of Birds of the Lower King Parrot Valley">Birds of the Lower King Parrot Valley</a><a href="https://pub-29dae901eb3a4181a391a7ad2da51560.r2.dev/library/Regional_Birds_Woodland-Birds-of-North-East-Victoria_DSE_2013.pdf" target="_blank" rel="noopener"><img src="assets/img/cover-woodland-birds.jpg" alt="Cover of Woodland Birds of North East Victoria">Woodland Birds of North East Victoria</a><a href="https://pub-29dae901eb3a4181a391a7ad2da51560.r2.dev/library/Regional_Rural-Land_Conserving-Wildlife-on-Your-Farm_GBCMA_2018.pdf" target="_blank" rel="noopener"><img src="assets/img/cover-wildlife-farm.jpg" alt="Cover of Wildlife Conservation in Farm Landscapes">Wildlife Conservation in Farm Landscapes</a></div>
+<div class="txt"><h3>People to talk to</h3>
+<p><a href="https://birdlife.org.au/groups/birdlife-murray-goulburn/" target="_blank" rel="noopener">BirdLife Murray Goulburn</a> runs monthly outings, including in the Euroa and Violet Town areas. The <a href="https://www.strathbogieranges.org" target="_blank" rel="noopener">Strathbogie Ranges Conservation Management Network</a> works on habitat nearby. For the Authority's 2027 program, call 03 5822 7700. The <a href="https://aussiebirdcount.org.au" target="_blank" rel="noopener">Aussie Bird Count</a> runs from 18 to 24 October.</p></div>
+<p class="totoc"><a href="#in-this-issue">Contents</a></p></div></section>
+<section class="sec cream" id="weeds" aria-labelledby="weeds-h">
+
+<div class="in"><header class="ah"><p class="kick">December to February</p><h2 id="weeds-h">Summer weeds: what to do, what to leave</h2></header>
+<div class="txt"><p class="first">Summer is usually a poor time to spray: in hot weather, weeds grow more slowly and take up less chemical. The control calendars in <a href="https://pub-29dae901eb3a4181a391a7ad2da51560.r2.dev/library/Regional_Weeds_Weeds-of-Central-Victoria_CentralVicCouncils_2024.pdf" target="_blank" rel="noopener">Weeds of Central Victoria</a>, the booklet the network helped write, leave December and January largely blank. But there are still useful jobs to do, depending on the weed.</p></div>
+<div class="weed"><img src="assets/img/weed-blackberry.jpg" alt="Blackberry" loading="lazy"><div><h3>Blackberry</h3><p>Fruits from December to March. Keep the spray in the shed while berries are present, as native finches eat them. Treat the plant after fruiting, before the leaves drop.</p><p><a href="https://agriculture.vic.gov.au/biosecurity/weeds/weeds-information/blackberry" target="_blank" rel="noopener">How to identify and control it</a></p><p class="cr">Photograph: karenbennetts, iNaturalist, CC BY-NC</p></div></div><div class="weed"><img src="assets/img/weed-st-johns-wort.jpg" alt="St John&#x27;s wort" loading="lazy"><div><h3>St John's wort</h3><p>Flowers from November to January, the time to spot-spray it. Once the flowers turn brown, it is too late. Pulling works only if you remove the whole root. Keep stock off it while it flowers, as it makes them sensitive to sunlight.</p><p><a href="https://weeds.dpi.nsw.gov.au/Weed/StJohnsWort" target="_blank" rel="noopener">How to identify and control it</a></p><p class="cr">Photograph: rangerpuffin, iNaturalist, CC BY-NC</p></div></div><div class="weed"><img src="assets/img/weed-bathurst-burr.jpg" alt="Bathurst burr" loading="lazy"><div><h3>Bathurst burr</h3><p>Burrs form from February, so pull plants now, before they appear. If burrs are already present, bag the plants.</p><p><a href="https://weeds.dpi.nsw.gov.au/Weed/BathurstBurr" target="_blank" rel="noopener">How to identify and control it</a></p><p class="cr">Photograph: bernie-l, iNaturalist, CC BY-NC</p></div></div><div class="weed"><img src="assets/img/weed-gorse.jpg" alt="Gorse" loading="lazy"><div><h3>Gorse</h3><p>Seeds last at least 25 years in the soil. Keep slashers away until autumn, as machinery in gorse can start a fire. Spot-spray regrowth.</p><p><a href="https://agriculture.vic.gov.au/biosecurity/weeds/weeds-information/gorse" target="_blank" rel="noopener">How to identify and control it</a></p><p class="cr">Photograph: mononymous, iNaturalist, CC BY-NC</p></div></div><div class="weed"><img src="assets/img/weed-african-boxthorn.jpg" alt="African boxthorn" loading="lazy"><div><h3>African boxthorn</h3><p>Avoid spraying in hot weather or when the plant is stressed. Wait until it is growing well.</p><p><a href="https://agriculture.vic.gov.au/biosecurity/weeds/weeds-information/african-boxthorn" target="_blank" rel="noopener">How to identify and control it</a></p><p class="cr">Photograph: chrislindorff, iNaturalist, CC BY</p></div></div><div class="weed"><img src="assets/img/weed-english-broom.jpg" alt="English broom" loading="lazy"><div><h3>English broom</h3><p>Pods split on hot days, scattering seed. Pull seedlings as soon as you find them.</p><p><a href="https://agriculture.vic.gov.au/biosecurity/weeds/weeds-information/english-broom" target="_blank" rel="noopener">How to identify and control it</a></p><p class="cr">Photograph: possumpete, iNaturalist, CC BY</p></div></div><div class="weed"><img src="assets/img/weed-serrated-tussock.jpg" alt="Serrated tussock" loading="lazy"><div><h3>Serrated tussock</h3><p>Drops seed until February. Clean any machine that has passed through it, then treat the weed in autumn. The <a href="https://pub-29dae901eb3a4181a391a7ad2da51560.r2.dev/library/Regional_Weeds_Serrated-Tussock-Annual-Control-Calendar_VSTWP_2017.pdf" target="_blank" rel="noopener">control calendar</a> sets out the timing.</p><p><a href="https://agriculture.vic.gov.au/biosecurity/weeds/weeds-information/serrated-tussock" target="_blank" rel="noopener">How to identify and control it</a></p><p class="cr">Photograph: dmecological, iNaturalist, CC BY-NC</p></div></div>
+<div class="txt"><h3>Ask next door</h3>
+<p>A <a href="https://ageconsearch.umn.edu/record/175334" target="_blank" rel="noopener">New South Wales study</a> modelled what happens when one farm sprays serrated tussock but its neighbours do nothing: the weed returned within seven to ten years. Control is more likely to last when neighbours act together, so ask yours what they plan to do this autumn.</p>
+<h3>Gear you can borrow</h3>
+<p>The Glenaroua Land Management Group has a 500-litre spray trailer with a boom and two hose reels. Dabyminga Landcare members can borrow the group's spray unit. <a href="mailto:swglandcare@gmail.com?subject=Borrowing%20spray%20gear&amp;body=Hi%20Luca%2C%0A%0AI%20would%20like%20to%20borrow%20spray%20equipment.%0A%0AWeed%20and%20rough%20area%3A%0AProperty%20or%20nearest%20town%3A%0AGroup%2C%20if%20a%20member%20of%20one%3A%0AName%3A%0APhone%3A%0A">Email the network</a> to arrange to borrow either.</p>
+<h3>More help</h3>
+<p>Mitchell Shire offers <a href="https://www.mitchellshire.vic.gov.au/residents/trees-weeds-and-nature-strips/managing-weeds" target="_blank" rel="noopener">advice on managing weeds</a> and a form to report them. Landcare Victoria's webinar on emerging weeds is available <a href="https://youtu.be/Pj9CfieQzlw" target="_blank" rel="noopener">on YouTube</a>.</p></div>
+<p class="totoc"><a href="#in-this-issue">Contents</a></p></div></section>
+<section class="sec pap" id="food" aria-labelledby="food-h">
+
+<div class="in"><header class="ah"><p class="kick">An idea, and a count</p><h2 id="food-h">Could we grow food together?</h2></header>
+<div class="txt"><p class="first">According to Foodbank's <a href="https://www.foodbank.org.au/the-warning-signs-victoria-cant-ignore/" target="_blank" rel="noopener">2026 Hunger Report</a>, around one in three Victorian households struggled to put enough food on the table in the past year. Food insecurity is worse in the regions than in Melbourne, with about one household in four going without. Some of those households are our neighbours.</p>
+<p>Landcare knows soil and water, and how to bring people together for a working bee. Since spring, a question has taken shape: could the network grow food as well as trees?</p></div>
+<figure class="wide"><img src="assets/img/garden-ceres.jpg" alt="Terraced vegetable beds on a slope with polytunnels and a cafe behind." width="1280" height="960" loading="lazy" decoding="async"><figcaption><span class="cap">Vegetable beds at CERES, Brunswick East.</span> <span class="cr">Photograph: Michael Coghlan, CC BY-SA</span></figcaption></figure>
+<div class="txt"><p>The idea is a shared growing site within the network, designed and run by the people involved. It could have individual beds or a larger patch tended together, with produce shared, sold or given to a food relief group.</p>
+<h3>What is in it for you</h3>
+<p>Fresh vegetables are one benefit. The site could also be a place to learn from experienced growers and find company throughout the year, not just at the annual winter planting. For Landcare, it is a chance to meet people who might never come to a tree-planting day.</p>
+<h3>It is already working elsewhere</h3>
+<p>For ten years, volunteers at <a href="https://www.fareshare.net.au/latest-news/abbotsford-garden-celebrates-10-years-of-growth/" target="_blank" rel="noopener">FareShare's kitchen garden in Abbotsford</a> have grown thousands of kilograms of vegetables each year, all cooked into meals for people in hardship. <a href="https://ceres.org.au/" target="_blank" rel="noopener">CERES</a> in Brunswick East has run community gardens and an urban farm since 1982. At Freshwater Creek near Geelong, the <a href="https://mattersjournal.com/stories/how-the-common-ground-project-is-making-small-scale-farming-bigger" target="_blank" rel="noopener">Common Ground Project</a> farms four acres and helped supply food relief during the pandemic.</p></div>
+<div class="gal two2"><figure><img src="assets/img/g-community-garden-merri-corner.jpg" alt="Sunflowers and vegetables in a small community garden with a water tank." width="1000" height="750" loading="lazy"><figcaption>Merri Corner community garden</figcaption></figure><figure><img src="assets/img/g-community-garden-collingwood-plots.jpg" alt="Fenced garden plots on a hillside." width="1000" height="743" loading="lazy"><figcaption>Plots at Collingwood Children's Farm</figcaption></figure></div><p class="galcr">Photographs: <a href="https://commons.wikimedia.org/wiki/File:2011_MerriCorner_community_garden_Australia_5355964141.jpg" target="_blank" rel="noopener">Gavin Anderson</a> (CC BY-SA), <a href="https://commons.wikimedia.org/wiki/File:Collingwood_Children%27s_Farm_-_plots_and_animals.JPG" target="_blank" rel="noopener">pfctdayelise</a> (CC BY-SA).</p>
+<div class="txt"><h3>There is help to be had</h3>
+<p>Closer to home, Mitchell and Murrindindi shire councils are running <a href="https://www.mitchellshire.vic.gov.au/news/funding-to-help-nourish-neighbourhoods-in-mitchell-and-murrindindi" target="_blank" rel="noopener">Nourishing Neighbourhoods</a>, a three-year VicHealth project with The Centre in Seymour and local neighbourhood houses. It includes shared gardens and seed saving. The state's <a href="https://www.vic.gov.au/community-food-security-program-local-grants" target="_blank" rel="noopener">community food security grants</a> have supported not-for-profits and volunteer groups helping people facing food insecurity, with grants of $10,000 to $100,000; this year's round has closed. <a href="https://www.sheppartonfoodshare.org.au/about" target="_blank" rel="noopener">Shepparton Foodshare</a> collects surplus food for relief agencies and schools across the region.</p>
+<h3>Tell us if you are in</h3>
+<p>Growing food takes steady work. Someone needs to water the site in February, and community gardens can place too much responsibility on a few people. Before committing funds, the committee wants to know who would take part and how much time they could give. An afternoon each week or an occasional Saturday would help. If you have land with water or commercial growing experience, the committee is especially keen to hear from you.</p>
+<p><a href="mailto:swglandcare@gmail.com?subject=A%20network%20growing%20site&amp;body=Hi%20Luca%2C%0A%0AI%20would%20take%20part%20in%20a%20network%20growing%20site.%0A%0ATime%20I%20could%20give%3A%20an%20afternoon%20a%20week%20%2F%20a%20Saturday%20now%20and%20then%20%2F%20other%3A%0AI%20have%20land%20with%20water%3A%20yes%20%2F%20no%0AI%20have%20grown%20commercially%3A%20yes%20%2F%20no%0A%0AName%3A%0ANearest%20town%3A%0APhone%3A%0A">Email the network</a> to register your interest.</p></div>
+<p class="totoc"><a href="#in-this-issue">Contents</a></p></div></section>
+<section class="sec cream" id="kurk" aria-labelledby="kurk-h">
+<figure class="lead"><a href="https://youtu.be/T2QVw86-a-w" target="_blank" rel="noopener"><img src="assets/img/kurkuruc-creek-film-1280.jpg" alt="Title frame of the film Planting Kurkuruc Creek." width="1280" height="720" loading="lazy" decoding="async"></a><figcaption><span class="cap">Planting Kurkuruc Creek, four minutes, on YouTube.</span> <span class="cr">Photograph: South West Goulburn Landcare Network</span></figcaption></figure>
+<div class="in"><header class="ah"><p class="kick">Glenaroua Station, 20 and 21 June</p><h2 id="kurk-h">Four minutes on Kurkuruc Creek</h2></header>
+<div class="txt"><p class="first">A <a href="https://youtu.be/T2QVw86-a-w" target="_blank" rel="noopener">four-minute film on YouTube</a> revisits June's planting at Glenaroua Station, where more than 120 volunteers planted 3,500 native trees and shrubs over two muddy days.</p>
+<p>On Saturday, volunteers built guards, sorted seedlings and planted the first 500 trees by the creek. On Sunday, school students, Scouts, Rotary and the Pajero 4WD Club planted 3,000 more upstream. The film includes a minute on planting a tree properly, a useful refresher for anyone joining next year.</p></div>
+<figure class="wide"><img src="assets/img/glenaroua-crowd-2026.jpg" alt="A big group of volunteers gathered under a spreading gum tree." width="1400" height="1050" loading="lazy" decoding="async"><figcaption><span class="cap">Sunday&#x27;s crew at Glenaroua Station, 21 June 2026.</span> <span class="cr">Photograph: South West Goulburn Landcare Network</span></figcaption></figure>
+<div class="txt"><p>The Glenaroua Land Management Group and the network hosted the weekend. TreeProject and the Goulburn Broken Catchment Management Authority supplied the tubestock, supported by grants from Inland Rail and the Community Bank. We acknowledge the support of Inland Rail for this project.</p></div>
+<aside class="tp"><a href="https://treeproject.org.au" target="_blank" rel="noopener"><img src="assets/img/treeproject-logo.png" alt="TreeProject"></a><p>Well done to TreeProject, whose volunteers grow our seedlings in their own backyards. They won the <a href="https://www.landcarevic.org.au/landcare-magazine/landcare-magazine-spring-2026/environmental-volunteer-award/" target="_blank" rel="noopener">Environmental Volunteer Group Award</a> at the 2026 Victorian Landcare Awards in October. Since 1989 they have raised more than three million seedlings. You can <a href="https://treeproject.org.au/how-you-can-help/volunteer/" target="_blank" rel="noopener">grow some yourself</a> or <a href="https://treeproject.org.au/landholders/order-seedlings-introduction/" target="_blank" rel="noopener">order them for your place</a>.</p></aside>
+<div class="txt"><p>The next planting takes place on <a href="https://swglandcare.org.au/events" target="_blank" rel="noopener">19 and 20 June 2027</a>.</p></div>
+<p class="totoc"><a href="#in-this-issue">Contents</a></p></div></section>
+<section class="sec pap" id="member" aria-labelledby="member-h">
+
+<div class="in"><header class="ah"><p class="kick">On the website</p><h2 id="member-h">The first member photo is in</h2></header>
+<div class="txt"><p class="first">Dabyminga Landcare's members area opened at the group's annual general meeting at the Tallarook Hotel on 15 November. Members can join or renew online, add photographs to the <a href="https://swglandcare.org.au/gallery" target="_blank" rel="noopener">gallery</a> and choose whether each appears on the public page or in the members' album. The first photographs are in. One of them is on the public page: a lace monitor about 1.5 metres long, caught on video on Ennis Road, Tallarook, on 16 October.</p></div>
+<figure class="col"><a href="https://swglandcare.org.au/gallery" target="_blank" rel="noopener"><img src="assets/img/lace-monitor.jpg" alt="A large lace monitor on the ground beside a road." width="456" height="520" loading="lazy" decoding="async"></a><figcaption><span class="cap">Lace monitor, about 1.5 metres long. Ennis Road, Tallarook, 16 October 2026.</span> <span class="cr">Photograph: Ian Christie, Dabyminga Landcare</span></figcaption></figure>
+<div class="txt"><p>The site also has plenty to explore. The <a href="https://swglandcare.org.au/library" target="_blank" rel="noopener">Library</a> offers 134 publications and 200 research papers. The <a href="https://swglandcare.org.au/library/nest-boxes" target="_blank" rel="noopener">nest box kit</a> includes six designs, full-size cutting templates, assembly sheets and 3D models you can rotate on screen. You are welcome to copy the kit, with credit to the network.</p>
+<p>Any group in the network can set up a members area like Dabyminga's. Discuss it with your committee or <a href="mailto:swglandcare@gmail.com?subject=A%20members%20area%20for%20our%20group&amp;body=Hi%20Luca%2C%0A%0AOur%20group%20would%20like%20to%20know%20more%20about%20a%20members%20area%20on%20the%20website.%0A%0AGroup%3A%0AName%3A%0APhone%3A%0A">email the network</a>.</p></div>
+<p class="totoc"><a href="#in-this-issue">Contents</a></p></div></section>
+<section class="sec cream" id="whatson" aria-labelledby="whatson-h">
+
+<div class="in"><header class="ah"><p class="kick">Calendar</p><h2 id="whatson-h">What's on: January to March</h2></header>
+<div class="txt"><p><strong>Sheep nutrition: Wednesday 20 and Thursday 21 January, 6.00pm to 7.30pm, online.</strong> Stock Sense at the Victorian Farmers Federation is running two sessions. On Wednesday, livestock nutritionist Jess Revell covers sheep's needs at each stage, condition scoring and how to build a feed budget for a small property. Thursday's session focuses on supplementary feeding: reading a feed test, comparing hay, grain and pellets, and introducing grain without causing acidosis. Free. <a href="https://us02web.zoom.us/webinar/register/WN_EpUMkrA3TAGjYUZDFOmZhQ" target="_blank" rel="noopener">One registration covers both nights</a>.</p>
+<p><strong>Stock water security: Wednesday 3 and Thursday 4 February, 6.00pm to 7.30pm, online.</strong> Greg Bekker of Agriculture Victoria leads both sessions. The first covers building a water budget for stock and household use, then estimating how much water your dams hold. The second looks at water quality, shortages, firefighting supply, shed-roof harvesting and fencing off dams. Free. <a href="https://us02web.zoom.us/webinar/register/WN_NVLMu2AfSreVwcaiHW-Ywg" target="_blank" rel="noopener">One registration covers both nights</a>.</p>
+<p>Recordings of all four sessions will be available on the Stock Sense YouTube channel. Find the program at <a href="https://vff.org.au/services/stock-sense" target="_blank" rel="noopener">vff.org.au</a>.</p>
+<p><strong>Grazing for Profit: Friday 26 February, 9am to 4pm, Tatong Recreation Reserve.</strong> Nic Kentish of RCS (Resource Consulting Services) runs a one-day workshop at Tatong, south of Benalla, on the grazing and business decisions that make a farm pay. It covers where a farm business loses money, how to get more from each paddock, and how to keep the country in good order while you do. $150 a person, or $250 for two from the same business, lunch included. <a href="https://events.humanitix.com/rcs-grazing-for-profit-1-day-workshop-with-nic-kentish" target="_blank" rel="noopener">Book online</a>. The Goulburn Broken Catchment Management Authority's Nature Services for Ag project and Rodwells Benalla support the day.</p></div>
+<figure class="col flyer"><a href="https://events.humanitix.com/rcs-grazing-for-profit-1-day-workshop-with-nic-kentish" target="_blank" rel="noopener"><img src="assets/img/grazing-for-profit-flyer-tatong.jpg" alt="Flyer for the Grazing for Profit one-day workshop with Nic Kentish at Tatong Recreation Reserve on Friday 26 February 2027, 9am to 4pm, $150 a person." width="1000" height="1415" loading="lazy" decoding="async"></a><figcaption><span class="cap">Click the flyer to book.</span> <span class="cr">Flyer: Goulburn Broken Catchment Management Authority</span></figcaption></figure>
+<figure class="wide"><img src="assets/img/field-day-marquee.jpg" alt="People on camp chairs watch a presentation under a blue marquee with hills behind." width="998" height="665" loading="lazy" decoding="async"><figcaption><span class="cap">Your project could be the one on the screen.</span> <span class="cr">Photograph: South West Goulburn Landcare Network</span></figcaption></figure>
+<div class="txt"><h3>Tell your story at the National Landcare Conference</h3>
+<p>Landcare Australia is seeking speakers for its conference in Adelaide from 5 to 8 September 2027. It wants what our groups know best: practical local work that others can adapt. You can propose a talk, a panel of up to three people, or an A3 poster displayed without you having to stand beside it.</p>
+<p>Your idea must fit one of four themes: nature repair and restoring biodiversity; technology and innovation; community-driven Landcare; or sustainable agriculture and climate adaptation. Submit a title of up to 50 characters and an abstract of up to 500 words by Monday 8 March. There is no submission fee. Proposals will be judged on their fit with the theme, originality and the practical steps they offer attendees. The <a href="https://nationallandcareconference.org.au/wp-content/uploads/2026/11/2027-Abstract-Submission-Guidelines.pdf" target="_blank" rel="noopener">full guidelines</a> and <a href="https://nationallandcareconference.org.au/call-for-abstracts/" target="_blank" rel="noopener">application form</a> are online.</p>
+<p>If you have a project worth sharing, <a href="mailto:swglandcare@gmail.com?subject=A%20talk%20for%20the%20National%20Landcare%20Conference&amp;body=Hi%20Luca%2C%0A%0AI%20have%20a%20project%20I%20would%20like%20to%20present%20at%20the%20National%20Landcare%20Conference.%0A%0AThe%20project%20in%20a%20sentence%20or%20two%3A%0AName%3A%0AGroup%3A%0APhone%3A%0A">email the network</a> and we will help you prepare the presentation.</p>
+<p><strong>General Jeffery Soil Health Award: nominations close 31 March.</strong> The winner receives $20,000 for a soils project. Self-nominations are not accepted, so <a href="https://landcareaustralia.org.au/general-jeffery-soil-health-award/" target="_blank" rel="noopener">nominate a neighbour</a> whose soil work deserves recognition.</p></div>
+<p class="totoc"><a href="#in-this-issue">Contents</a></p></div></section>
+<section class="sec pap" id="dates" aria-labelledby="dates-h">
+
+<div class="in"><header class="ah"><p class="kick">Calendar</p><h2 id="dates-h">Dates for 2027</h2></header>
+<div class="txt"><p>Planting days and other events go on <a href="https://swglandcare.org.au/events" target="_blank" rel="noopener">our calendar page</a> as they are confirmed.</p></div><section class="cal-m"><h3 class="cal-mh">Summer to winter <span>2027</span></h3><ol class="cal"><li class="ev"><time class="tile" datetime="2027-01-20"><span class="wd">Wed</span><span class="d">20</span><span class="mo">Jan</span></time><div class="ev-what"><h4 class="ev-t"><a href="https://us02web.zoom.us/webinar/register/WN_EpUMkrA3TAGjYUZDFOmZhQ" target="_blank" rel="noopener">Sheep nutrition webinars</a></h4><p class="ev-when">Wednesday 20 January 2027</p></div><div class="ev-where"><p class="ev-v">Online</p><p class="ev-n">Wednesday 20 and Thursday 21 January, 6.00pm. Stock Sense</p></div></li><li class="ev"><time class="tile" datetime="2027-01-26"><span class="wd">Tue</span><span class="d">26</span><span class="mo">Jan</span></time><div class="ev-what"><h4 class="ev-t">Australia Day in Broadford</h4><p class="ev-when">Tuesday 26 January 2027</p></div><div class="ev-where"><p class="ev-v">Broadford</p><p class="ev-n">The Glenaroua Land Management Group runs the marquees and the food stall</p></div></li><li class="ev"><time class="tile" datetime="2027-01-31"><span class="wd">Sun</span><span class="d">31</span><span class="mo">Jan</span></time><div class="ev-what"><h4 class="ev-t"><a href="https://landcareaustralia.org.au/bob-hawke-landcare-award" target="_blank" rel="noopener">Bob Hawke Landcare Award nominations close</a></h4><p class="ev-when">Sunday 31 January 2027</p></div><div class="ev-where"><p class="ev-v">Online</p><p class="ev-n">landcareaustralia.org.au</p></div></li><li class="ev"><time class="tile" datetime="2027-02-03"><span class="wd">Wed</span><span class="d">3</span><span class="mo">Feb</span></time><div class="ev-what"><h4 class="ev-t"><a href="https://us02web.zoom.us/webinar/register/WN_NVLMu2AfSreVwcaiHW-Ywg" target="_blank" rel="noopener">Stock water security webinars</a></h4><p class="ev-when">Wednesday 3 February 2027</p></div><div class="ev-where"><p class="ev-v">Online</p><p class="ev-n">Wednesday 3 and Thursday 4 February, 6.00pm. Stock Sense</p></div></li><li class="ev"><time class="tile" datetime="2027-02-26"><span class="wd">Fri</span><span class="d">26</span><span class="mo">Feb</span></time><div class="ev-what"><h4 class="ev-t"><a href="https://events.humanitix.com/rcs-grazing-for-profit-1-day-workshop-with-nic-kentish" target="_blank" rel="noopener">Grazing for Profit workshop</a></h4><p class="ev-when">Friday 26 February 2027</p></div><div class="ev-where"><p class="ev-v">Tatong Recreation Reserve</p><p class="ev-n">9am to 4pm, $150. RCS and the Goulburn Broken Catchment Management Authority</p></div></li><li class="ev"><time class="tile" datetime="2027-03-08"><span class="wd">Mon</span><span class="d">8</span><span class="mo">Mar</span></time><div class="ev-what"><h4 class="ev-t"><a href="https://nationallandcareconference.org.au/call-for-abstracts/" target="_blank" rel="noopener">National Landcare Conference abstracts due</a></h4><p class="ev-when">Monday 8 March 2027</p></div><div class="ev-where"><p class="ev-v">Online</p><p class="ev-n">nationallandcareconference.org.au</p></div></li><li class="ev"><time class="tile" datetime="2027-03-31"><span class="wd">Wed</span><span class="d">31</span><span class="mo">Mar</span></time><div class="ev-what"><h4 class="ev-t"><a href="https://landcareaustralia.org.au/general-jeffery-soil-health-award/" target="_blank" rel="noopener">General Jeffery Soil Health Award nominations close</a></h4><p class="ev-when">Wednesday 31 March 2027</p></div><div class="ev-where"><p class="ev-v">Online</p><p class="ev-n">landcareaustralia.org.au</p></div></li><li class="ev"><time class="tile" datetime="2027-06-19"><span class="wd">Sat</span><span class="d">19</span><span class="mo">Jun</span></time><div class="ev-what"><h4 class="ev-t"><a href="https://swglandcare.org.au/events" target="_blank" rel="noopener">Glenaroua community planting</a></h4><p class="ev-when">Saturday 19 June 2027</p></div><div class="ev-where"><p class="ev-v">Argyle, Whitegate Road, Glenaroua</p><p class="ev-n">Saturday 19 and Sunday 20 June</p></div></li></ol></section><div class="txt"><p>Dabyminga Landcare is planning a community tree plant for June 2027. The day and the site will go on the calendar page once they are set.</p></div>
+<p class="totoc"><a href="#in-this-issue">Contents</a></p></div></section>
+<section class="sec cream" id="lvi" aria-labelledby="lvi-h">
+
+<div class="in"><header class="ah"><p class="kick">Around the state</p><h2 id="lvi-h">From Landcare Victoria</h2></header>
+<div class="txt nb"><p class="first">Nominations are open for the 2027 <a href="https://landcareaustralia.org.au/bob-hawke-landcare-award" target="_blank" rel="noopener">Bob Hawke Landcare Award</a>, recognising a person leading sustainable agriculture in their district. The award includes a $30,000 package. Apply by Sunday 31 January.</p>
+<p>Planning a Landcare event on private property? Landcare Victoria's <a href="https://landcarevictoria.org.au" target="_blank" rel="noopener">website</a> has a Landowner Permission and Access Agreement for groups to use, along with guides, fact sheets and templates.</p>
+<p>Have a story to share? Issue 93 of the <a href="https://www.landcarevic.org.au/landcare-magazine/" target="_blank" rel="noopener">Victorian Landcare Magazine</a> has the theme "The next 40 years". Contributions are due by the end of March.</p></div>
+<p class="totoc"><a href="#in-this-issue">Contents</a></p></div></section>
+<section class="sec pap" id="neigh" aria-labelledby="neigh-h">
+
+<div class="in"><header class="ah"><p class="kick">Around the catchment</p><h2 id="neigh-h">From our neighbours</h2></header>
+<div class="txt nb"><h3>Shells with superpowers</h3></div>
+<figure class="col"><a href="https://www.inaturalist.org/observations/297212804" target="_blank" rel="noopener"><img src="assets/img/mussel-shell.jpg" alt="The pearly inside of a freshwater mussel shell lying on moss." width="1024" height="768" loading="lazy" decoding="async"></a><figcaption><span class="cap">The shell of a billabong mussel, Victoria.</span> <span class="cr">Photograph: jemeny, iNaturalist, CC BY-NC</span></figcaption></figure>
+<div class="txt nb"><p class="first">The Goulburn Broken Catchment Management Authority and the Taungurung Land and Waters Council ran a field day on freshwater mussels with Dr Nicole McCasker of Charles Sturt University. As mussels feed, they filter the water. River mussels grow to about 20 centimetres, and their young depend on native fish for transport and survival. Large shell middens along the Murray show how long people have eaten them, but nobody knows how many remain. Read <a href="https://www.facebook.com/gbcma/posts/everyone-has-a-superpower-even-a-little-freshwater-musselas-part-of-our-connecti/1534313542065988/" target="_blank" rel="noopener">the Authority's post about the field day</a> and <a href="https://www.flow-mer.org.au/stories/where-have-all-the-freshwater-mussels-gone" target="_blank" rel="noopener">Dr McCasker's story on where the mussels have gone</a>.</p>
+<h3>Fire season is here</h3>
+<p>The Fire Danger Period began in Mitchell Shire at 1am on Monday 30 November. Burning off now requires a written permit from the Country Fire Authority, which you can <a href="https://firepermits.vic.gov.au/" target="_blank" rel="noopener">apply for online</a>. On town blocks, grass must be kept below 20 centimetres. Rural properties need an adequate fire break, which the council inspects. The council is also slashing 500 kilometres of roadside before Christmas. See <a href="https://www.mitchellshire.vic.gov.au/news/fire-danger-period-now-in-place" target="_blank" rel="noopener">its notice</a> and guide to <a href="https://www.mitchellshire.vic.gov.au/residents/emergencies/plan-and-prepare-for-an-emergency/planning-for-an-emergency/preparing-your-property-for-fire" target="_blank" rel="noopener">preparing a rural property</a>.</p>
+<h3>Blackberry: five minutes of your time</h3></div>
+<figure class="col"><a href="https://www.inaturalist.org/observations/417590350" target="_blank" rel="noopener"><img src="assets/img/blackberry-fence.jpg" alt="Flowering blackberry pushing through a wire fence." width="1024" height="768" loading="lazy" decoding="async"></a><figcaption><span class="cap">Blackberry on the move, Mernda, November 2026.</span> <span class="cr">Photograph: rangerpuffin, iNaturalist, CC BY-NC</span></figcaption></figure>
+<div class="txt nb"><p>Since 2001, the <a href="https://www.vicblackberrytaskforce.com.au" target="_blank" rel="noopener">Victorian Blackberry Taskforce</a> has helped communities tackle blackberry together. It is asking groups it has worked with to share what helped. If your group has taken part, fill in <a href="https://forms.gle/xPsjhLzbe9tSn8pM7" target="_blank" rel="noopener">the survey</a>.</p>
+<h3>A new mayor for Mitchell</h3>
+<p>Councillor Ned Jeffery became mayor and Councillor Andrea Pace became deputy mayor on 16 November. Both represent North Ward. Read <a href="https://www.facebook.com/MitchellShire/posts/mitchell-shire-council-has-a-new-mayorat-tonights-statutory-meeting-councillors-/1577251871105886/" target="_blank" rel="noopener">the council's announcement</a>.</p>
+<h3>A statewide plan for pests and weeds</h3>
+<p>Landcare Victoria's Members Council reviewed a draft Pest and Weed Strategy in November. Read the update in its <a href="https://mailchi.mp/landcarevictoria/december" target="_blank" rel="noopener">December newsletter</a>.</p></div>
+<p class="totoc"><a href="#in-this-issue">Contents</a></p></div></section>
+<section class="sec cream" id="christmas" aria-labelledby="christmas-h">
+
+<div class="in"><header class="ah"><p class="kick">From the network</p><h2 id="christmas-h">Merry Christmas, and thank you</h2></header>
+<div class="txt"><p class="first">Pat yourself on the back. Go on, nobody is looking. This year you stood in the mud at Glenaroua Station and put 3,500 trees in the ground. You built guards, carted water, cooked for the crowd, counted wildflowers, tackled blackberry, sat through committee meetings on cold nights and turned up again when asked. Most of it happened without a photograph or a thank you.</p></div>
+<figure class="wide"><img src="assets/img/christmas-illustration.jpg" alt="Illustration: a tiny gum seedling in a tree guard decorated as a Christmas tree, with bush animals and volunteers around it." width="1344" height="756" loading="lazy" decoding="async"><figcaption><span class="cap">Merry Christmas from the network.</span> <span class="cr">Illustration: made with Google Gemini</span></figcaption></figure>
+<div class="txt"><p>So here it is: thank you to every volunteer, landholder, committee member and partner who gave time to this country in 2026. The creeks are better for it, and so is the company.</p>
+<p>The trees will need a drink over summer, and so will you. Have a Merry Christmas and a happy New Year. We will see you out there in 2027.</p>
+<p>Luca Brew<br>Landcare Facilitator</p></div>
+<p class="totoc"><a href="#in-this-issue">Contents</a></p></div></section>
+</main>
+</div>
+
+<footer class="foot"><div class="in">
+<div class="fgrid">
+ <div>
+  <h2 class="fh">Get in touch</h2>
+  <p><strong>Luca Brew</strong><br>Landcare Facilitator<br>South West Goulburn Landcare Network</p>
+  <p><a href="tel:+61409515630">0409 515 630</a><br><a href="mailto:swglandcare@gmail.com?subject=A%20question%20for%20the%20network&amp;body=Hi%20Luca%2C%0A%0A">swglandcare@gmail.com</a><br><a href="https://swglandcare.org.au/" target="_blank" rel="noopener">swglandcare.org.au</a></p>
+ </div>
+ <div>
+  <h2 class="fh">The network</h2>
+  <p>South West Goulburn Landcare Network is a member organisation of Landcare Victoria, and includes Glenaroua Land Management Group and Dabyminga Landcare Incorporated.</p>
+ </div>
+ <div>
+  <h2 class="fh">Subscribe</h2>
+  <p><a class="btn light" href="https://eepurl.com/i824Ok" target="_blank" rel="noopener">Subscribe to the newsletter</a></p>
+ </div>
+</div>
+<div class="flogos">
+ <img src="assets/img/logo-swgln.jpg" alt="South West Goulburn Landcare Network" width="520" height="211" loading="lazy" decoding="async">
+ <img src="assets/img/logo-glenaroua.jpg" alt="Glenaroua Land Management Group" width="700" height="297" loading="lazy" decoding="async">
+ <img src="assets/img/logo-dabyminga.jpg" alt="Dabyminga Landcare Incorporated" width="700" height="297" loading="lazy" decoding="async">
+</div>
+<p class="disc">The views and recommendations in this newsletter are the facilitator's own and do not necessarily reflect those of the South West Goulburn Landcare Network, its committee or its member groups. Published December 2026.</p>
+</div></footer>
+
+<script>
+(function(){
+ var b=document.getElementById('bar');
+ function u(){var h=document.documentElement;var m=h.scrollHeight-h.clientHeight;
+  b.style.width=(m>0?(h.scrollTop/m)*100:0)+'%';}
+ addEventListener('scroll',u,{passive:true});u();
+ // Mark the article in view in the side contents.
+ var links={};[].forEach.call(document.querySelectorAll('.toc-side a[href^="#"]'),function(a){links[a.getAttribute('href').slice(1)]=a;});
+ if('IntersectionObserver' in window){
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){var a=links[e.target.id];if(!a)return;
+   if(e.isIntersecting){for(var k in links)links[k].removeAttribute('aria-current');a.setAttribute('aria-current','true');}});},{rootMargin:'-40% 0px -55% 0px'});
+  for(var id in links){var s=document.getElementById(id);if(s)io.observe(s);}
+ }
+ // Close the phone contents after a choice.
+ [].forEach.call(document.querySelectorAll('.toc-m a'),function(a){a.addEventListener('click',function(){a.closest('details').open=false;});});
+ // The display fonts change text metrics when they arrive, which lands a #hash link in the wrong place. Re-aim once they settle.
+ function aim(){if(!location.hash)return;var t=document.getElementById(location.hash.slice(1));if(t)t.scrollIntoView();}
+ if(document.fonts&&document.fonts.ready){document.fonts.ready.then(function(){setTimeout(aim,60);});}
+ addEventListener('load',function(){setTimeout(aim,120);});
+})();
+</script>
+</body>
+</html>
